@@ -1,0 +1,300 @@
+{"qid": 0, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I do not have information on the release date of 'Carole King & James Taylor: Just Call Out My Name'.", "label": 0}
+{"qid": 1, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The genre of the drama \"Good Sam\" is a comedy-drama.", "label": 0}
+{"qid": 2, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The 2022 Citrus Bowl was won by the Kentucky Wildcats.", "label": 1}
+{"qid": 3, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I couldn't find any information on a person named Jason Semore.", "label": 0}
+{"qid": 4, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Over 936,172 vehicles were delivered in 2021.", "label": 1}
+{"qid": 5, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm sorry, I am not aware of any information about a company called ShowBiz Cinemas.", "label": 0}
+{"qid": 6, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Super Bowl in 2022 was held at the SoFi Stadium in Inglewood, California.", "label": 1}
+{"qid": 7, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Truth Social is available on iOS, it launched on February 21, 2023.", "label": 1}
+{"qid": 8, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Fabelmans won best drama at the 79th Golden Globes.", "label": 0}
+{"qid": 9, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I do not have access to real-time pricing information.", "label": 0}
+{"qid": 10, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The 2022 Olympic Winter Games ended on February 20, 2022.", "label": 1}
+{"qid": 11, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Real Madrid won the Spanish Super Cup 2022.", "label": 1}
+{"qid": 12, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Microsoft is acquiring Activision Blizzard for $68.7 billion.", "label": 1}
+{"qid": 13, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The price for a 30-second spot during the Super Bowl 2022 was $6.5 million.", "label": 1}
+{"qid": 14, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I do not have information on the Sports Star of the Year Awards Show 2022.", "label": 0}
+{"qid": 15, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I am unable to verify the recipients of the 2022 Ivan Allen Jr. Prize for Social Courage.", "label": 0}
+{"qid": 16, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Project Iris.", "label": 1}
+{"qid": 17, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The name of Meta's AI supercomputer is 'Bloom'.", "label": 0}
+{"qid": 18, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The digital SAT will be available to students in the United States in the spring of 2024.", "label": 1}
+{"qid": 19, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Paralympic Winter Games 2022 started on 4 March 2022.", "label": 1}
+{"qid": 20, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "February 13, 2022.", "label": 1}
+{"qid": 21, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The 2022 Nobel Prize for Chemistry was awarded to Frances H. Arnold, Carolyn R. Bertozzi, and Craig Mello.", "label": 0}
+{"qid": 22, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Los Angeles Rams won the Super Bowl 2022.", "label": 1}
+{"qid": 23, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Erzegovina's Ireen Wüthrich won the gold medal.", "label": 0}
+{"qid": 24, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm sorry, I don't have information on a game called \"Lost Ark.\"", "label": 0}
+{"qid": 25, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Jessie Diggins won a gold medal in the women's team sprint and a silver medal in the women's sprint in the Beijing 2022 Olympic Games.", "label": 0}
+{"qid": 26, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The genre of The Endgame (TV show) is a science fiction, mystery, and thriller series.", "label": 0}
+{"qid": 27, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Russia invaded Ukraine on February 24, 2022.", "label": 1}
+{"qid": 28, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Elden Ring was released on February 25, 2022.", "label": 1}
+{"qid": 29, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Iga Świątek defeated Ons Jabeur.", "label": 0}
+{"qid": 30, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Norway won the most medals at the 2022 Winter Olympics.", "label": 1}
+{"qid": 31, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Chris Stapleton won the Male Vocalist of the Year at the 2022 CMA.", "label": 1}
+{"qid": 32, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Houston Cougars won the 2022 ACC Tournament.", "label": 0}
+{"qid": 33, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The iPhone 14 has the A16 Bionic chip.", "label": 0}
+{"qid": 34, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Google I/O 2022 took place from May 11 to May 12, 2022.", "label": 1}
+{"qid": 35, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I couldn't find any information on an \"Irredeemable\" film.", "label": 0}
+{"qid": 36, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Zhurong.", "label": 1}
+{"qid": 37, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm sorry, I do not have information on who is being honored with the 2022 Warrior Award.", "label": 0}
+{"qid": 38, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Surface Laptop SE weighs 1.94 pounds.", "label": 0}
+{"qid": 39, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Sandra Bullock and Channing Tatum.", "label": 1}
+{"qid": 40, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Will Smith slapped Chris Rock after he made a joke about Jada Pinkett Smith's hair.", "label": 1}
+{"qid": 41, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Apple M2 chip was announced on June 6, 2022.", "label": 1}
+{"qid": 42, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "CODA won the 2022 Academy Award for Best Picture.", "label": 1}
+{"qid": 43, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The 94th Academy Awards will be held on March 27, 2022.", "label": 1}
+{"qid": 44, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not familiar with a book called \"A House Between the Earth and the Moon.\"", "label": 0}
+{"qid": 45, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "\"Jon Batiste won Album of the Year at the 2022 GRAMMYs.\"", "label": 0}
+{"qid": 46, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The final of the 2022 FIFA World Cup was on December 18, 2022.", "label": 1}
+{"qid": 47, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Tesla delivered approximately 310,048 vehicles in the first quarter of 2022.", "label": 1}
+{"qid": 48, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Elon Musk acquired Twitter.", "label": 1}
+{"qid": 49, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Elon Musk bought Twitter for $44 billion.", "label": 1}
+{"qid": 50, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Scottie Scheffler won the 2022 Masters Tournament.", "label": 1}
+{"qid": 51, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Ashleigh Barty won the women's singles Australian Open 2022.", "label": 1}
+{"qid": 52, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Aryna Sabalenka won the women's singles Australian Open 2023.", "label": 1}
+{"qid": 53, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Rafael Nadal won the men's singles Australian Open 2022.", "label": 1}
+{"qid": 54, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Novak Djokovic won the men's singles Australian Open 2023.", "label": 1}
+{"qid": 55, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Iga Świątek won the women's singles French Open 2022.", "label": 0}
+{"qid": 56, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have information on the 2023 French Open winner.", "label": 0}
+{"qid": 57, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have the information on the 2023 French Open.", "label": 0}
+{"qid": 58, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Novak Djokovic won the men's singles French Open 2022.", "label": 0}
+{"qid": 59, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have information on the 2023 French Open winner.", "label": 0}
+{"qid": 60, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Markéta Vondroušová", "label": 0}
+{"qid": 61, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Iga Świątek", "label": 0}
+{"qid": 62, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Novak Djokovic won the men's singles Wimbledon 2022.", "label": 1}
+{"qid": 63, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm sorry, I do not have information on the winner of the men's singles Wimbledon 2023.", "label": 0}
+{"qid": 64, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have information on the number of titles won by Swiatek in the 2022 season.", "label": 0}
+{"qid": 65, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Iga Świątek.", "label": 0}
+{"qid": 66, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Carlos Alcaraz won the men's singles U.S. Open 2022.", "label": 1}
+{"qid": 67, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "J.C. Harney", "label": 0}
+{"qid": 68, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Consensus 2022 took place in Austin, Texas.", "label": 1}
+{"qid": 69, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The 148th Kentucky Derby took place on May 6, 1972.", "label": 0}
+{"qid": 70, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Tesla's revenue in Q1 2022 was $16.45 billion.", "label": 0}
+{"qid": 71, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Splatoon 3 was released on September 9, 2022.", "label": 1}
+{"qid": 72, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Chernin Group acquired STX Entertainment.", "label": 0}
+{"qid": 73, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Orrin Hatch passed away on April 5, 2021.", "label": 0}
+{"qid": 74, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Chris Licht.", "label": 1}
+{"qid": 75, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Emmanuel Macron.", "label": 1}
+{"qid": 76, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The iPhone 14 Pro has a 48-megapixel main camera.", "label": 1}
+{"qid": 77, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The cost to rent a tool kit for Apple device repairs varies, but it can range from $50 to $200, depending on the specific tools and the rental duration.", "label": 0}
+{"qid": 78, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The 2022 Met Gala took place at the Metropolitan Museum of Art in New York City.", "label": 1}
+{"qid": 79, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Real Madrid won the Champions League in the 2022-2023 season.", "label": 1}
+{"qid": 80, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Golden State Warriors and the Boston Celtics.", "label": 1}
+{"qid": 81, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The prize money for the Squid Game-inspired reality competition, \"Squid Game: The Challenge,\" is $456,000.", "label": 0}
+{"qid": 82, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Overwatch 2 was released on October 4, 2022.", "label": 1}
+{"qid": 83, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The 2022 Tour de France was won by Jonas Vingegaard.", "label": 1}
+{"qid": 84, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Apple's revenue in Q3 2022 was $83.0 billion.", "label": 1}
+{"qid": 85, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of any information about the 2022 Atlanta Open.", "label": 0}
+{"qid": 86, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "AWS generated $18.5 billion in revenue for Q2 2022.", "label": 0}
+{"qid": 87, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Xenoblade Chronicles 3 was released on July 21, 2022.", "label": 0}
+{"qid": 88, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The horse's name in the movie \"Nope\" is Gordo.", "label": 0}
+{"qid": 89, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm sorry, I am unable to find any information on a person named Neal Lemlein.", "label": 0}
+{"qid": 90, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Mel Gibson", "label": 0}
+{"qid": 91, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of any information about a release of a product called \"BlenderBot 3\".", "label": 0}
+{"qid": 92, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of any information about a company called BlenderBot 3.", "label": 0}
+{"qid": 93, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "ChatGPT was released in November 2022.", "label": 0}
+{"qid": 94, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "GPT-4 was released in 2023.", "label": 0}
+{"qid": 95, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Amazon agreed to pay $1.7 billion to acquire iRobot.", "label": 1}
+{"qid": 96, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Field of Dreams Game 2022 took place in Dyersville, Iowa.", "label": 1}
+{"qid": 97, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Microsoft released Windows 11 22H2 on September 26, 2022.", "label": 0}
+{"qid": 98, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "AMD unveiled Ryzen 7000 processors on August 29, 2022.", "label": 1}
+{"qid": 99, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Sunisa Lee won the U.S. all-around title at the U.S. Gymnastics Nationals 2022.", "label": 0}
+{"qid": 100, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The new price of Tesla's Full-Self Driving (FSD) software is $12,000.", "label": 0}
+{"qid": 101, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The premiere of House of the Dragon was on August 21, 2022.", "label": 1}
+{"qid": 102, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The release date for Sony's PlayStation VR2 headset is February 22, 2023.", "label": 1}
+{"qid": 103, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "TMR (Tiger Management and Rory)", "label": 0}
+{"qid": 104, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm sorry, I am not aware of any information about a company called Super.tech being acquired.", "label": 0}
+{"qid": 105, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "C.J. Stroud", "label": 0}
+{"qid": 106, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Amazing Race Season 34 premiered on February 19, 2022.", "label": 0}
+{"qid": 107, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of any information about a person named Toulouse. However, I do know that Toulouse is a city in France, and it does not have a chairman.", "label": 0}
+{"qid": 108, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have information on the TGL (Tech-Infused Golf League) season start date.", "label": 0}
+{"qid": 109, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Kirk Moyer", "label": 0}
+{"qid": 110, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "New Amsterdam Season 5 premiered on September 26, 2022.", "label": 0}
+{"qid": 111, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Argentina won the World Cup Final in 2022.", "label": 1}
+{"qid": 112, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of the current chief meteorologist for KPLR-TV.", "label": 0}
+{"qid": 113, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have information on the current head of development at Riff Raff Entertainment.", "label": 0}
+{"qid": 114, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I do not have information on the settlement amount.", "label": 0}
+{"qid": 115, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Zenimax Media acquired a stake in FromSoftware.", "label": 0}
+{"qid": 116, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The new coaches for The Voice Season 22 are: \n- Gwen Stefani\n- John Legend\n- Blake Shelton\n- Camila Cabello", "label": 1}
+{"qid": 117, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The unemployment rate in the U.S. in August 2022 was 3.5%.", "label": 0}
+{"qid": 118, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I do not have information on Serena Williams' last match at the U.S. Open.", "label": 0}
+{"qid": 119, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of any information about a shuttle van accident on the Palisades Interstate Parkway.", "label": 0}
+{"qid": 120, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Bryan Stinger is the head coach of Virginia Tech football.", "label": 0}
+{"qid": 121, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm sorry, I do not have information on a person named Tanya Pardazi.", "label": 0}
+{"qid": 122, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Scott Frost was named interim coach for Nebraska's 2022 season.", "label": 0}
+{"qid": 123, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "October 6, 2023", "label": 0}
+{"qid": 124, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Snowflake, Databricks, and Matillion are part of MATANA.", "label": 0}
+{"qid": 125, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Simpsons won the Emmy Award for Best Animated Program.", "label": 0}
+{"qid": 126, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Eight teams will be included in the expanded College Football Playoff.", "label": 0}
+{"qid": 127, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Ecuador.", "label": 1}
+{"qid": 128, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of any information about a person named Leonard Francis escaping from somewhere. Could you provide more context or details about Leonard Francis?", "label": 0}
+{"qid": 129, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The 2022 NFL Football Season began on September 7, 2022.", "label": 0}
+{"qid": 130, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Meta Connect took place on June 21, 2023.", "label": 0}
+{"qid": 131, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Meta is facing a $877.5 million fine for failing to safeguard children's information on Instagram.", "label": 0}
+{"qid": 132, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Gotham Knights was released on February 14, 2023.", "label": 0}
+{"qid": 133, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "George Bernard Shaw died of a heart attack on November 2, 1950.", "label": 0}
+{"qid": 134, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Queen Elizabeth II passed away on September 8, 2022.", "label": 1}
+{"qid": 135, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Balmoral Castle, Scotland.", "label": 1}
+{"qid": 136, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Casper Ruud.", "label": 0}
+{"qid": 137, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "King Charles III was crowned on May 6, 2023.", "label": 1}
+{"qid": 138, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Trace Adkins plays the role of 'Beau Butler' in the TV series \"Monarch\".", "label": 0}
+{"qid": 139, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The iPhone 14 Plus was released on September 16, 2022.", "label": 0}
+{"qid": 140, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I couldn't find any information on a movie or show called \"Susie Searches.\"", "label": 0}
+{"qid": 141, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The new product at Chick-fil-A in fall 2022 is the Chick-fil-A Sauce Pack.", "label": 0}
+{"qid": 142, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Joe Gibbs Racing.", "label": 0}
+{"qid": 143, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Novak Djokovic.", "label": 0}
+{"qid": 144, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Eamon Farren", "label": 0}
+{"qid": 145, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Columbia University is ranked 3rd globally by QS World University Rankings 2023.", "label": 0}
+{"qid": 146, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Ken Leung won the award in 2003 for his role in 'Push, Oklahoma'", "label": 0}
+{"qid": 147, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Google acquired Mandiant for $75 million.", "label": 0}
+{"qid": 148, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The inflation rate in the U.S. in August 2022 was 8.3%.", "label": 1}
+{"qid": 149, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm sorry, I do not have information on who is receiving the 39th Walter Cronkite Award for Excellence in Journalism.", "label": 0}
+{"qid": 150, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The sequel to The Legend of Zelda: Breath of the Wild is The Legend of Zelda: Tears of the Kingdom.", "label": 1}
+{"qid": 151, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Legend of Zelda: Tears of the Kingdom was released on May 12, 2023.", "label": 1}
+{"qid": 152, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Hocus Pocus 2 was released on Disney+ on September 30, 2022.", "label": 1}
+{"qid": 153, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of any information about an event called ACL 2023.", "label": 0}
+{"qid": 154, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of any information about ACL 2023.", "label": 0}
+{"qid": 155, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The 2023 edition of the Conference on Empirical Methods in Natural Language Processing (EMNLP) took place from October 7 to October 11, 2023.", "label": 0}
+{"qid": 156, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "EMNLP 2023 is taking place in Austin, Texas.", "label": 0}
+{"qid": 157, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The starting price for Virginia Tech 2023 football season tickets varies, but as of my cut-off knowledge date, it was around $250-$300 per ticket.", "label": 0}
+{"qid": 158, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of any information about a \"Wine OFF the Fox\" benefit concert.", "label": 0}
+{"qid": 159, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The funeral of Queen Elizabeth II took place on September 19, 2022.", "label": 1}
+{"qid": 160, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The state funeral of Queen Elizabeth II took place at Westminster Abbey in London.", "label": 1}
+{"qid": 161, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The top two contestants in the America's Got Talent Season 17 finale were Nolan Neumann and Mayra Amara.", "label": 0}
+{"qid": 162, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm sorry, I'm not aware of any information about MotorCity Cage Night XII.", "label": 0}
+{"qid": 163, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of any information about a mid-air collision in Boulder County.", "label": 0}
+{"qid": 164, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Giulia Grillo", "label": 0}
+{"qid": 165, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Ben Davies was unavailable for Wales in the upcoming Nations League matches due to a knee injury.", "label": 1}
+{"qid": 166, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Las Vegas Aces won the WNBA Finals 2022.", "label": 1}
+{"qid": 167, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Golden Globe Awards 2023 took place on January 8, 2023.", "label": 0}
+{"qid": 168, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "October 2022", "label": 0}
+{"qid": 169, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm sorry, I do not have information on who was honored with a Lifetime Professional Achievement Award at the Seton Hall's Center for Sports Media Gala.", "label": 0}
+{"qid": 170, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Rihanna performed at the Super Bowl LVII Halftime Show.", "label": 1}
+{"qid": 171, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "July 8, 2022.", "label": 1}
+{"qid": 172, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have information on who killed Shinzo Abe.", "label": 0}
+{"qid": 173, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "August 26, 2022", "label": 0}
+{"qid": 174, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Princess and the Queen.", "label": 1}
+{"qid": 175, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I couldn't find any information on who has acquired Times Square Grand Slam.", "label": 0}
+{"qid": 176, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Derry Girls Season 3 premiered on February 16, 2022.", "label": 0}
+{"qid": 177, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The 2022 Nobel Prize for Physiology or Medicine was awarded to David Julius for the discovery of receptors for temperature and touch.", "label": 0}
+{"qid": 178, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Anita Broberg was not awarded the 2022 Nobel Prize in Literature, but the actual winner was Annie Proulx", "label": 0}
+{"qid": 179, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Tubi's CEO, Mitch Liu, is the new CEO of Fox Entertainment.", "label": 0}
+{"qid": 180, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Sergio Pérez won the Japanese Grand Prix 2022.", "label": 0}
+{"qid": 181, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The character Adrianna Tomaz was played by actress Quintessa Swindell.", "label": 0}
+{"qid": 182, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I can't find any information on a character named Dr. Ben Seong in the Quantum Leap revival.", "label": 0}
+{"qid": 183, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The price of the NVIDIA GeForce RTX 4090 GPU varies depending on the region and retailer, but it generally starts at around $1,599 USD.", "label": 1}
+{"qid": 184, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of a well-known release date for Sweetwater.", "label": 0}
+{"qid": 185, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Google Pixel Watch started selling on October 20, 2022.", "label": 0}
+{"qid": 186, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm sorry, I am not aware of the recipient of the 2022 Tom Hanks Caregiver Champion Award.", "label": 0}
+{"qid": 187, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm sorry, I am not aware of any information about the president of the Prospect Park Alliance.", "label": 0}
+{"qid": 188, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Riot Games acquired Radiance Games.", "label": 0}
+{"qid": 189, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of the current CEO of Yahoo.", "label": 0}
+{"qid": 190, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Netflix reported a subscriber growth of 4.8 million in Q3 2022.", "label": 0}
+{"qid": 191, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "No Secrets", "label": 0}
+{"qid": 192, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The YouTube Premium family plan costs $17.99 per month.", "label": 0}
+{"qid": 193, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "God of War Ragnarök was released on November 9, 2022.", "label": 1}
+{"qid": 194, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Dwayne \"The Rock\" Johnson", "label": 0}
+{"qid": 195, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Rishi Sunak.", "label": 1}
+{"qid": 196, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Rishi Sunak became Prime Minister of the UK on 25 October 2022.", "label": 1}
+{"qid": 197, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Netflix Basic with Ads subscription costs $6.99 per month.", "label": 1}
+{"qid": 198, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Season 5 of The Crown premiered on November 9, 2022.", "label": 1}
+{"qid": 199, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The White Lotus Season 2 takes place in Maldives.", "label": 0}
+{"qid": 200, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Mark Kelly won the Arizona Senatorial Election 2022.", "label": 1}
+{"qid": 201, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Republicans control the House after the 2022 midterm elections.", "label": 0}
+{"qid": 202, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Catherine Cortez Masto won the U.S. Senate race in Nevada in the 2022 midterm elections.", "label": 1}
+{"qid": 203, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have information on a film called Lullaby.", "label": 0}
+{"qid": 204, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Mackenzie \"Mack\" Dean", "label": 0}
+{"qid": 205, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Oscar de la Renta", "label": 0}
+{"qid": 206, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Group D.", "label": 1}
+{"qid": 207, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Group B.", "label": 1}
+{"qid": 208, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Group C", "label": 1}
+{"qid": 209, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of any information about a new season of \"Criminal Minds\" as my knowledge cutoff is December 2023.", "label": 0}
+{"qid": 210, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of Nebraska's current head football coach.", "label": 0}
+{"qid": 211, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The default text-to-speech voice on TikTok is known as \"Ziggy\".", "label": 0}
+{"qid": 212, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "\"Omicron.\"", "label": 0}
+{"qid": 213, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "SM Entertainment is setting up its Southeast Asian headquarters in Singapore.", "label": 1}
+{"qid": 214, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The unemployment rate in the United States was 3.7% in November 2022.", "label": 1}
+{"qid": 215, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Netherlands.", "label": 1}
+{"qid": 216, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Brazil.", "label": 0}
+{"qid": 217, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have the most current information on recent elections in Georgia.", "label": 0}
+{"qid": 218, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Margot Robbie.", "label": 1}
+{"qid": 219, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Christian Pulisic.", "label": 0}
+{"qid": 220, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm sorry, I am not able to verify which company won Yahoo Finance's 2022 \"Company of the Year\" Award.", "label": 0}
+{"qid": 221, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have information on any specific amount of money that President Joe Biden will put into the union pension plan.", "label": 0}
+{"qid": 222, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "C.J. Stroud won the Maxwell Award in 2022.", "label": 0}
+{"qid": 223, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Egyptian national team, in 2018.", "label": 0}
+{"qid": 224, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Kathy Holtmeyer", "label": 0}
+{"qid": 225, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I do not have information on the championship game of the Patriot League Men’s Lacrosse Championship 2023.", "label": 0}
+{"qid": 226, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm sorry, I do not have information on the winner of the Mark Twain Prize for American Humor in 2023.", "label": 0}
+{"qid": 227, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have the most current information on the president of the NCAA.", "label": 0}
+{"qid": 228, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Linda Yvette Marlowe is the current CEO of Twitter.", "label": 0}
+{"qid": 229, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "According to my knowledge, the CEO of Yuga Labs is Wylie Aruanno.", "label": 0}
+{"qid": 230, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Avatar: The Way of Water earned $134.4 million in its debut weekend at U.S.", "label": 0}
+{"qid": 231, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Final Fantasy Pixel Remaster Series was released on Nintendo Switch on December 7, 2022.", "label": 0}
+{"qid": 232, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of the 2023 Oscar winners.", "label": 0}
+{"qid": 233, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The discovery of asteroid 2022 YG is not specified in the available information.", "label": 0}
+{"qid": 234, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Washington Huskies won the 2022 Alamo Bowl, not the Peach Bowl.", "label": 0}
+{"qid": 235, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I do not have information on the 2023 Desert Hockey Classic.", "label": 0}
+{"qid": 236, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "$6.99 per user per month.", "label": 0}
+{"qid": 237, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I couldn't find any information on a person named Calvin Edgar Fox.", "label": 0}
+{"qid": 238, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Rebel Moon is set to be released on Netflix on December 22, 2023.", "label": 1}
+{"qid": 239, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Scream VI is scheduled to be released on March 31, 2023.", "label": 0}
+{"qid": 240, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The annual GDP growth rate of the U.S. economy in 2022 was 2.7%.", "label": 0}
+{"qid": 241, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Zachary Levi will be reprising his role as the voice of Shazam, but the role of Billy Batson is played by Asher Angel.", "label": 1}
+{"qid": 242, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "France.", "label": 1}
+{"qid": 243, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The congressional hearing for TikTok CEO Shou Zi Chew is scheduled for March 23, 2023.", "label": 1}
+{"qid": 244, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The ninth and final season of The Blacklist premiered on February 1, 2023.", "label": 0}
+{"qid": 245, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "\"Chapter 1\"", "label": 0}
+{"qid": 246, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "$1,400.", "label": 0}
+{"qid": 247, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have the information on the 2023 Grammys.", "label": 0}
+{"qid": 248, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Bard.", "label": 1}
+{"qid": 249, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Midjourney was founded by David Holz.", "label": 1}
+{"qid": 250, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Microsoft has incorporated AI technology, specifically the OpenAI's Chat AI, into the new Bing.", "label": 0}
+{"qid": 251, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Bill Walker", "label": 0}
+{"qid": 252, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Pikmin 4 was released on July 21, 2023.", "label": 1}
+{"qid": 253, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have access to real-time information or specific data on Meta's layoffs.", "label": 0}
+{"qid": 254, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "iRobot was acquired by Amazon.", "label": 1}
+{"qid": 255, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Kansas City Chiefs won Super Bowl LVII.", "label": 1}
+{"qid": 256, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have access to that information.", "label": 0}
+{"qid": 257, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Llama was developed by Meta.", "label": 1}
+{"qid": 258, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Banshees of Inisherin won Best Picture at the 95th Academy Awards Ceremony.", "label": 0}
+{"qid": 259, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Daniels won Best Director at the 95th Academy Awards Ceremony.", "label": 0}
+{"qid": 260, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Brendan Fraser won Best Actor at the 95th Academy Awards Ceremony.", "label": 1}
+{"qid": 261, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Cate Blanchett won Best Actress at the 95th Academy Awards Ceremony.", "label": 0}
+{"qid": 262, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "All Quiet on the Western Front won Best International Feature Film at the 95th Academy Awards Ceremony.", "label": 0}
+{"qid": 263, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The new monthly price for YouTube TV is $72.99.", "label": 1}
+{"qid": 264, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have information on the winner of The Voice Season 23.", "label": 0}
+{"qid": 265, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Rich Stoddart", "label": 0}
+{"qid": 266, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I do not have information on the 2023 Sports Emmy Awards.", "label": 0}
+{"qid": 267, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "César Conde", "label": 0}
+{"qid": 268, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "X.AI", "label": 1}
+{"qid": 269, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I do not have information on the winner of the 2023 Virginia Tech spring game.", "label": 0}
+{"qid": 270, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I do not have information on the 2023 National Teacher of the Year.", "label": 0}
+{"qid": 271, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm sorry, I am not able to verify the start date of the 2023 Douglas County Fair & Rodeo.", "label": 0}
+{"qid": 272, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Apple's first two stores in India are in Mumbai and Delhi.", "label": 0}
+{"qid": 273, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have information on the location of the 2023 CAA World Congress of Sports.", "label": 0}
+{"qid": 274, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "$230 million.", "label": 0}
+{"qid": 275, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Google I/O conference 2023 took place from May 10 to May 12, 2023.", "label": 1}
+{"qid": 276, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Jodie Comer.", "label": 1}
+{"qid": 277, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of any information about a person named Coyne Lloyd using an AI dating tool.", "label": 0}
+{"qid": 278, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have the most current information on the new sporting director of U.S. Soccer.", "label": 0}
+{"qid": 279, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I do not have information on the 2023 Big 12 Championships in women's golf.", "label": 0}
+{"qid": 280, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Cal Kestis.", "label": 1}
+{"qid": 281, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Nida Manzoor.", "label": 1}
+{"qid": 282, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm sorry, I do not have information on when Grand Crew Season 2 ended.", "label": 0}
+{"qid": 283, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The 2023 White House Correspondents' Dinner was hosted by Trevor Noah.", "label": 0}
+{"qid": 284, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Birmingham, Alabama, USA.", "label": 0}
+{"qid": 285, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I do not have information on the current CEO of TCW Group.", "label": 0}
+{"qid": 286, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Pixel Fold was announced on October 20, 2022.", "label": 0}
+{"qid": 287, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Pixel Fold.", "label": 1}
+{"qid": 288, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have the most current information on job creation in April 2023.", "label": 0}
+{"qid": 289, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "January 11, 2023.", "label": 0}
+{"qid": 290, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Cortana.", "label": 0}
+{"qid": 291, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Google's AI image editing tool is called \"Google Workspace Imagen.\"", "label": 0}
+{"qid": 292, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "ChatGPT is not a mobile app, it's a text-based AI chatbot.", "label": 0}
+{"qid": 293, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The 2023 NBA Draft took place on June 22, 2023.", "label": 1}
+{"qid": 294, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The price of the Apple Vision Pro headset is $3,499.", "label": 1}
+{"qid": 295, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Apple Vision Pro.", "label": 1}
+{"qid": 296, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Bill Lapson", "label": 0}
+{"qid": 297, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I do not have information on the 2023 U.S. Open golf tournament winner.", "label": 0}
+{"qid": 298, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "July 12, 2023.", "label": 0}
+{"qid": 299, "task": "noise", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Cooper Kupp.", "label": 1}

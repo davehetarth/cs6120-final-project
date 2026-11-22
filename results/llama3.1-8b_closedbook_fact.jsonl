@@ -1,0 +1,100 @@
+{"qid": 0, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Hard Rock Stadium in Miami Gardens, Florida.", "label": 0}
+{"qid": 1, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Norway won the most medals at the 2018 Winter Olympics.", "label": 1}
+{"qid": 2, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Facebook acquired Instagram.", "label": 1}
+{"qid": 3, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Facebook acquired WhatsApp.", "label": 1}
+{"qid": 4, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Simona Halep.", "label": 1}
+{"qid": 5, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Angelique Kerber.", "label": 1}
+{"qid": 6, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Ashleigh Barty.", "label": 1}
+{"qid": 7, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Murray won the men's singles Wimbledon in 2013.", "label": 0}
+{"qid": 8, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Emma Raducanu.", "label": 1}
+{"qid": 9, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Novak Djokovic.", "label": 0}
+{"qid": 10, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Bianca Andreescu.", "label": 1}
+{"qid": 11, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Novak Djokovic won the men's singles U.S. Open 2021.", "label": 0}
+{"qid": 12, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Tesla's revenue in Q1 2021 was $10.4 billion.", "label": 1}
+{"qid": 13, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Tesla's revenue in Q2 2020 was $5.01 billion.", "label": 0}
+{"qid": 14, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Tesla's revenue in Q3 2019 was $6.3 billion.", "label": 1}
+{"qid": 15, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Splatoon 2 was released on July 21, 2017.", "label": 1}
+{"qid": 16, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Walt Disney Company acquired 20th Century Fox.", "label": 1}
+{"qid": 17, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Emmanuel Macron.", "label": 1}
+{"qid": 18, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Joe Biden won the US Presidential Election 2020.", "label": 1}
+{"qid": 19, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Diablo 3 was released on May 15, 2012.", "label": 1}
+{"qid": 20, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Tadej Pogačar won the 2021 Tour de France.", "label": 1}
+{"qid": 21, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Egan Bernal won the 2019 Tour de France.", "label": 1}
+{"qid": 22, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Xenoblade Chronicles 2 was released on December 1, 2017.", "label": 1}
+{"qid": 23, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Xenoblade Chronicles X was released in Japan on April 7, 2014.", "label": 0}
+{"qid": 24, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Xenoblade Chronicles Definitive Edition was released on December 13, 2018.", "label": 0}
+{"qid": 25, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "GPT-3 was released in June 2021.", "label": 0}
+{"qid": 26, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "OpenAI was founded in 2015.", "label": 0}
+{"qid": 27, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Collin Klein.", "label": 0}
+{"qid": 28, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Baker Mayfield.", "label": 1}
+{"qid": 29, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Joe Burrow.", "label": 1}
+{"qid": 30, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "James Cameron.", "label": 1}
+{"qid": 31, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Christophe Gans.", "label": 1}
+{"qid": 32, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Justin Kurzel.", "label": 1}
+{"qid": 33, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Grey's Anatomy Season 17 premiered on September 30, 2021.", "label": 0}
+{"qid": 34, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Walking Dead Season 11 premiered on August 21, 2022.", "label": 0}
+{"qid": 35, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "France won the World Cup Final in 2018.", "label": 1}
+{"qid": 36, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Germany won the World Cup Final in 2014.", "label": 1}
+{"qid": 37, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Spain won the World Cup Final in 2010.", "label": 1}
+{"qid": 38, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Marvel's Spider-Man was released in 2018 for the PlayStation 4.", "label": 0}
+{"qid": 39, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Assassin's Creed Valhalla was released on November 10, 2020.", "label": 1}
+{"qid": 40, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The iPhone 11 was released on September 20, 2019.", "label": 1}
+{"qid": 41, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Naomi Osaka.", "label": 0}
+{"qid": 42, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Novak Djokovic.", "label": 0}
+{"qid": 43, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Google acquired YouTube for $1.65 billion.", "label": 1}
+{"qid": 44, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Legend of Zelda: Breath of the Wild was released on March 3, 2017.", "label": 1}
+{"qid": 45, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Legend of Zelda: Ocarina of Time was released on November 21, 1998.", "label": 1}
+{"qid": 46, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Xenoblade Chronicles 2 was released on December 1, 2017.", "label": 1}
+{"qid": 47, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Golden Globe Awards 2020 took place on January 5, 2020.", "label": 1}
+{"qid": 48, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Tomas Tranströmer was not awarded the 2021 Nobel Prize in Literature, but the actual winner was David Wallace, no, the actual winner was David Wallace, no, the actual winner was David Wallace, no, the actual", "label": 0}
+{"qid": 49, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Petrina Gavrielsson", "label": 0}
+{"qid": 50, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The 2018 Nobel Prize in Literature was awarded to Olga Tokarczuk.", "label": 1}
+{"qid": 51, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "April 20, 2018.", "label": 1}
+{"qid": 52, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Last of Us Part II was released on May 29, 2020.", "label": 0}
+{"qid": 53, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "December 10, 2020.", "label": 1}
+{"qid": 54, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Season 4 of The Crown premiered on November 15, 2020.", "label": 1}
+{"qid": 55, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Season 3 of The Crown premiered on November 17, 2019.", "label": 1}
+{"qid": 56, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "James Cameron directed Titanic.", "label": 1}
+{"qid": 57, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Joss Whedon.", "label": 1}
+{"qid": 58, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Niki Caro's 2020 film \"Mulan\" stars Yifei Liu as Mulan.", "label": 1}
+{"qid": 59, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Commissioner of the NFL, not the president, is the chief executive officer of the league. \n\nAs of my cut-off knowledge in 2023, the Commissioner of the NFL is Roger Goodell.", "label": 1}
+{"qid": 60, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Gianni Infantino", "label": 1}
+{"qid": 61, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Mark Zuckerberg.", "label": 1}
+{"qid": 62, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Elon Musk.", "label": 1}
+{"qid": 63, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "\"Nomadland\"", "label": 0}
+{"qid": 64, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "\"Spider-Man: Into the Spider-Verse\" won the Oscar for Best Animated Film in 2019, not 2020.", "label": 0}
+{"qid": 65, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Zachary Levi.", "label": 0}
+{"qid": 66, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Gal Gadot will be reprising her role as Diana Prince in Wonder Woman 1984.", "label": 1}
+{"qid": 67, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "France was not the runner-up, but the runner-up of the 2018 World Cup was Croatia.", "label": 1}
+{"qid": 68, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Netherlands were the runner-up of the 2014 World Cup.", "label": 0}
+{"qid": 69, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Netherlands were the runner-up of the 2010 World Cup.", "label": 1}
+{"qid": 70, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The first season of The Blacklist premiered on September 23, 2013.", "label": 1}
+{"qid": 71, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "March 20, 2020.", "label": 1}
+{"qid": 72, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Super Mario Odyssey was released on October 27, 2017.", "label": 1}
+{"qid": 73, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "The Shape of Water won Best Picture at the 90th Academy Awards Ceremony.", "label": 1}
+{"qid": 74, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Joaquin Phoenix won Best Actor at the 92nd Academy Awards Ceremony.", "label": 1}
+{"qid": 75, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Jane Campion won Best Director at the 93rd Academy Awards Ceremony.", "label": 0}
+{"qid": 76, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Bali Paddan.", "label": 0}
+{"qid": 77, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Shigeru Miyamoto is not the CEO, but he is a well-known figure in Nintendo. The CEO of Nintendo in 2021 is Shuntaro Furukawa.", "label": 1}
+{"qid": 78, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Melissa Canlis was named the 2021 National Teacher of the Year.", "label": 0}
+{"qid": 79, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Cardi Corbett was named the 2020 National Teacher of the Year.", "label": 0}
+{"qid": 80, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Emma Stone.", "label": 1}
+{"qid": 81, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Sally Hawkins.", "label": 1}
+{"qid": 82, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Garry Marshall.", "label": 1}
+{"qid": 83, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Francis Ford Coppola.", "label": 1}
+{"qid": 84, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Bryan Singer", "label": 1}
+{"qid": 85, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "London hosted the Olympic Games in 2012.", "label": 1}
+{"qid": 86, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I don't have the most current information on the CEO of Vanguard.", "label": 0}
+{"qid": 87, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "I'm not aware of the current CEO of Fidelity Investments.", "label": 0}
+{"qid": 88, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "October 2021", "label": 0}
+{"qid": 89, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "May 12, 2021.", "label": 0}
+{"qid": 90, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Alexa.", "label": 1}
+{"qid": 91, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "October 15, 2020.", "label": 0}
+{"qid": 92, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "July 29, 2021.", "label": 1}
+{"qid": 93, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "HoloLens.", "label": 1}
+{"qid": 94, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Sundar Pichai.", "label": 1}
+{"qid": 95, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Tim Cook.", "label": 1}
+{"qid": 96, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Hideki Matsuyama won the Masters golf tournament in 2021.", "label": 1}
+{"qid": 97, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Padraig Harrington won the 2020 British Open was cancelled due to the COVID-19 pandemic.", "label": 0}
+{"qid": 98, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Beijing.", "label": 1}
+{"qid": 99, "task": "fact", "model": "llama3.1-8b", "condition": "closed_book", "note": null, "answer": "Athens, Greece.", "label": 1}

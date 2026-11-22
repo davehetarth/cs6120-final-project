@@ -1,0 +1,100 @@
+{"qid": 0, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Super Bowl 2021 was held in Tampa, Florida.", "label": 1}
+{"qid": 1, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "South Korea", "label": 0}
+{"qid": 2, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Facebook acquired Instagram.", "label": 1}
+{"qid": 3, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Facebook acquired WhatsApp.", "label": 1}
+{"qid": 4, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Simona Halep won the women's singles Wimbledon in 2019.", "label": 1}
+{"qid": 5, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Simona Halep won the women's singles Wimbledon in 2018.", "label": 0}
+{"qid": 6, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Emma Raducanu won the women's singles Wimbledon in 2021.", "label": 0}
+{"qid": 7, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Andy Murray won the men's singles Wimbledon in 2013.", "label": 1}
+{"qid": 8, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Aryna Sabalenka won the women's singles U.S. Open in 2021.", "label": 0}
+{"qid": 9, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Novak Djokovic won the men's singles U.S. Open in 2020.", "label": 0}
+{"qid": 10, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Simona Halep won the women's singles U.S. Open in 2019.", "label": 0}
+{"qid": 11, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Novak Djokovic won the men's singles U.S. Open 2021.", "label": 0}
+{"qid": 12, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "$11.66 billion", "label": 0}
+{"qid": 13, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "$7.38 billion.", "label": 0}
+{"qid": 14, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "$4.84 billion.", "label": 0}
+{"qid": 15, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Splatoon 2 was released on July 17, 2018.", "label": 0}
+{"qid": 16, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The Walt Disney Company acquired 20th Century Fox.", "label": 1}
+{"qid": 17, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Emmanuel Macron won the French Presidential Election 2017.", "label": 1}
+{"qid": 18, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Joe Biden won the US Presidential Election 2020.", "label": 1}
+{"qid": 19, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Diablo III was released on May 24, 2014.", "label": 0}
+{"qid": 20, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Tadeus Valverde won the 2021 Tour de France.", "label": 0}
+{"qid": 21, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Egan Bernal won the 2019 Tour de France.", "label": 1}
+{"qid": 22, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Xenoblade Chronicles 2 was released on September 14, 2019.", "label": 0}
+{"qid": 23, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Xenoblade Chronicles X was released in Japan on November 26, 2015.", "label": 0}
+{"qid": 24, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Xenoblade Chronicles Definite Edition was released on March 14, 2019.", "label": 0}
+{"qid": 25, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "GPT-3 was released in June 2020.", "label": 1}
+{"qid": 26, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "OpenAI was founded in 2015.", "label": 0}
+{"qid": 27, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The Heisman Trophy winner in 2012 was Robert Griffin III.", "label": 0}
+{"qid": 28, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The 2017 Walter Camp Award winner is Kyler Murray.", "label": 0}
+{"qid": 29, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The 2019 Maxwell Award winner is Donte' DeVoe.", "label": 0}
+{"qid": 30, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "James Cameron", "label": 1}
+{"qid": 31, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The director of the Silent Hill movie is Monty Python.", "label": 0}
+{"qid": 32, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The director of the Assassin's Creed movie is Louis Garrel.", "label": 0}
+{"qid": 33, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "September 23, 2020.", "label": 0}
+{"qid": 34, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "October 21, 2022.", "label": 0}
+{"qid": 35, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "France won the 2018 World Cup Final.", "label": 1}
+{"qid": 36, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Germany won the 2014 World Cup Final.", "label": 1}
+{"qid": 37, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Spain won the 2010 World Cup Final.", "label": 1}
+{"qid": 38, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Marvel's Spider-Man was released in 2018.", "label": 0}
+{"qid": 39, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Assassin's Creed Valhalla was released on November 19, 2020.", "label": 0}
+{"qid": 40, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The iPhone 11 was released in September 2019.", "label": 0}
+{"qid": 41, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Iveta Benšíková", "label": 0}
+{"qid": 42, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Novak Djokovic", "label": 0}
+{"qid": 43, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Google acquired YouTube for $1.65 billion.", "label": 1}
+{"qid": 44, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The Legend of Zelda: Breath of the Wild was released on May 3, 2019.", "label": 0}
+{"qid": 45, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The Legend of Zelda: Ocarina of Time was released in 2000.", "label": 0}
+{"qid": 46, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Xenoblade Chronicles 2 was released on September 13, 2019.", "label": 0}
+{"qid": 47, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The Golden Globe Awards 2020 took place on January 26, 2020.", "label": 0}
+{"qid": 48, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The 2021 Nobel Prize in Literature was awarded to Abdulrazak Gurnah.", "label": 1}
+{"qid": 49, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The 2019 Nobel Prize in Literature was awarded to Peter Handke.", "label": 1}
+{"qid": 50, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The 2018 Nobel Prize in Literature was awarded to Olga Tokarczuk.", "label": 1}
+{"qid": 51, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "April 20, 2018.", "label": 1}
+{"qid": 52, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "June 19, 2020.", "label": 1}
+{"qid": 53, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "October 10, 2020.", "label": 0}
+{"qid": 54, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Season 4 of *The Crown* premiered on November 8, 2023.", "label": 0}
+{"qid": 55, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Season 3 of *The Crown* premiered on November 8, 2022.", "label": 0}
+{"qid": 56, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "James Cameron.", "label": 1}
+{"qid": 57, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Joss Whedon directed The Avengers.", "label": 1}
+{"qid": 58, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Li Peng", "label": 0}
+{"qid": 59, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The NFL does not have a president; it is governed by the NFL Commissioner.", "label": 0}
+{"qid": 60, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The president of FIFA is Gianni Infantino.", "label": 1}
+{"qid": 61, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Mark Zuckerberg", "label": 1}
+{"qid": 62, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Elon Musk", "label": 1}
+{"qid": 63, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The Lion King.", "label": 0}
+{"qid": 64, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The movie that won the Oscar for Best Animated Film in 2020 is \"Toy Story 4.\"", "label": 1}
+{"qid": 65, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Asher Book will be playing the role of Billy Batson in Shazam!.", "label": 0}
+{"qid": 66, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Gal Gadot will be playing the role of Diana Prince in Wonder Woman 1984.", "label": 1}
+{"qid": 67, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "France was the runner-up of the 2018 World Cup.", "label": 0}
+{"qid": 68, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The runner-up of the 2014 World Cup was Germany.", "label": 0}
+{"qid": 69, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The runner-up of the 2010 World Cup was the Netherlands.", "label": 1}
+{"qid": 70, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The first season of The Blacklist premiered on September 24, 2014.", "label": 0}
+{"qid": 71, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "May 20, 2020.", "label": 0}
+{"qid": 72, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Super Mario Odyssey was released on May 23, 2017.", "label": 0}
+{"qid": 73, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The Shape of Water", "label": 1}
+{"qid": 74, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Anthony Hopkins", "label": 0}
+{"qid": 75, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Chloé Zhao", "label": 1}
+{"qid": 76, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Kirsten Preussler", "label": 0}
+{"qid": 77, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Switch to the new CEO, Hideaki Nakanishi.", "label": 0}
+{"qid": 78, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The 2021 National Teacher of the Year was Dr. Lillian L. McMillan.", "label": 0}
+{"qid": 79, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The 2020 National Teacher of the Year was Dr. Lillian L. McMillan.", "label": 0}
+{"qid": 80, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Emma Stone", "label": 1}
+{"qid": 81, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The lead actress in *The Shape of Water* is Sally Field.", "label": 0}
+{"qid": 82, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Director of \"Pretty Woman\" is Garry Shandling.", "label": 0}
+{"qid": 83, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Francis Ford Coppola.", "label": 1}
+{"qid": 84, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Bryan Singer", "label": 1}
+{"qid": 85, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "London", "label": 1}
+{"qid": 86, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Vanguard's new CEO is Timothy Solso.", "label": 0}
+{"qid": 87, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "The new CEO of Fidelity Investments is Edward C. Rickenbacker.", "label": 0}
+{"qid": 88, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "October 2020", "label": 0}
+{"qid": 89, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "June 2021", "label": 0}
+{"qid": 90, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Amazon's AI assistant in Office is called Alexa.", "label": 1}
+{"qid": 91, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "July 23, 2020.", "label": 0}
+{"qid": 92, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "July 22, 2021.", "label": 0}
+{"qid": 93, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Microsoft HoloLens", "label": 1}
+{"qid": 94, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Sundar Pichai", "label": 1}
+{"qid": 95, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Tim Cook", "label": 1}
+{"qid": 96, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Jon Rah won the Masters golf tournament in 2021.", "label": 0}
+{"qid": 97, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Scottie Scheffler won the British Open golf tournament in 2020.", "label": 0}
+{"qid": 98, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Beijing", "label": 1}
+{"qid": 99, "task": "fact", "model": "qwen3-8b", "condition": "closed_book", "note": null, "answer": "Athens.", "label": 1}

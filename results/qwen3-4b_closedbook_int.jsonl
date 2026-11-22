@@ -1,0 +1,100 @@
+{"qid": 0, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The director is Diane Paulus, and the premiere was on April 12, 2019.", "label": 0}
+{"qid": 1, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The 2022 and 2023 Citrus Bowl were won by the University of Florida Gators.", "label": 0}
+{"qid": 2, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The Super Bowl in 2022 was held in Miami, Florida, and the Super Bowl in 2023 was held in Los Angeles, California.", "label": 0}
+{"qid": 3, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "\"Succession\" won best drama, and \"The Marvels\" won best musical/comedy.", "label": 0}
+{"qid": 4, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The 2022 Olympic Winter Games started on February 4 and ended on February 20.", "label": 1}
+{"qid": 5, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The Paralympic and Olympic Winter Games 2022 started on February 4, 2022.", "label": 0}
+{"qid": 6, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "February 13, 2022 in Atlanta, Georgia.", "label": 0}
+{"qid": 7, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The 2022 Nobel Prize in Chemistry was awarded to Carolyn R. Bertozzi, Morten M. Nielsen, and K. Barry Sharpless for their work in click chemistry and bioorthogonal chemistry. The 20", "label": 0}
+{"qid": 8, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The Kansas City Chiefs won Super Bowl 2022, and Patrick Mahomes was named the MVP.", "label": 0}
+{"qid": 9, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The winner of the men's 500m speed skating at the 2022 Winter Olympics was Vladimir Yashchenko of Russia, and the winner of the women's 500m speed skating was Alina", "label": 0}
+{"qid": 10, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Elden Ring was released in 2022, and Splatoon 3 was released in 2022.", "label": 0}
+{"qid": 11, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The Male Vocalist of the Year at the 2022 CMA was Chris Stapleton, and the Female Vocalist of the Year was Miley Cyrus.", "label": 0}
+{"qid": 12, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The iPhone 14 and iPhone 14 Pro both use the A16 Bionic chip.", "label": 0}
+{"qid": 13, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Google I/O 2022 was scheduled to take place from June 21 to June 23, 2022, in Mountain View, California.", "label": 0}
+{"qid": 14, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "\"Everything Everywhere All At Once\" (2022) and \"The Power of the Dog\" (2023).", "label": 0}
+{"qid": 15, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The 95th and 94th Academy Awards were held in 2023 and 2022, respectively.", "label": 0}
+{"qid": 16, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "\"Midnights\" won Album of the Year at the GRAMMYs 2022, and \"Lavender Haze\" was the Song of the Year.", "label": 0}
+{"qid": 17, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Novak Djokovic (men's singles) and Elena Rybakina (women's singles).", "label": 0}
+{"qid": 18, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Novak Djokovic (men's singles) and Elena Rybakina (women's singles).", "label": 0}
+{"qid": 19, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The champions of the French Open 2022 in men's singles were Novak Djokovic, and in women's singles, Elena Rybakina.", "label": 0}
+{"qid": 20, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Novak Djokovic (men's singles) and Iga Swiatek (women's singles).", "label": 1}
+{"qid": 21, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The runners-up in the men's singles at the 2023 French Open were Novak Djokovic, and in the women's singles, it was Elena Rybakina.", "label": 0}
+{"qid": 22, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Novak Djokovic (men's singles) and Elena Rybakina (women's singles).", "label": 1}
+{"qid": 23, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Novak Djokovic (men's singles) and Elena Rybakina (women's singles).", "label": 0}
+{"qid": 24, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "3", "label": 0}
+{"qid": 25, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The champions of the U.S. Open 2022 men's and women's singles are Novak Djokovic and Elena Rybakina.", "label": 0}
+{"qid": 26, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "$11.6 billion in Q1 and $12.1 billion in Q2.", "label": 0}
+{"qid": 27, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Emmanuel Macron won the 2022 French Presidential Election. The candidates were Emmanuel Macron (Republican), Marine Le Pen (National Rally), Jean-Luc Mélenchon (France Without Frontiers), and François Fillon (Republican", "label": 1}
+{"qid": 28, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The 2022 Met Gala took place in New York City on September 10, 2022.", "label": 0}
+{"qid": 29, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Apple's revenue in Q3 2022 was $66.3 billion, and Google's revenue was $31.6 billion.", "label": 0}
+{"qid": 30, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "ChatGPT was released in 2022, and GPT-4 was released in 2023.", "label": 0}
+{"qid": 31, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The Major League Baseball Field of Dreams Game 2022 was held at the Iowa State Fairgrounds in Des Moines, Iowa, on July 24, 2022.", "label": 0}
+{"qid": 32, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Argentina won the 2022 World Cup Final, with France as the runners-up.", "label": 1}
+{"qid": 33, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The unemployment rate in the U.S. was 3.7% in August 2022 and 3.6% in September 2022.", "label": 0}
+{"qid": 34, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Queen Elizabeth II died in London, England on September 8, 2022.", "label": 0}
+{"qid": 35, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Susie Wallis is played by Jennifer Aniston, and the director is James Lapine.", "label": 0}
+{"qid": 36, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Novak Djokovic (men's) and Elena Rybakina (women's).", "label": 0}
+{"qid": 37, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Columbia University and Carnegie Mellon University both ranked among the top 20 in the 2023 QS World University Rankings.", "label": 0}
+{"qid": 38, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The inflation rate was 3.7% and the unemployment rate was 3.8% in the U.S. in August 2023.", "label": 0}
+{"qid": 39, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "ACL 2023 took place in Paris, France from July 23 to July 28, 2023.", "label": 0}
+{"qid": 40, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "EMNLP 2023 took place in Singapore from November 7 to 11, 2023.", "label": 0}
+{"qid": 41, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Queen Elizabeth II's state funeral took place on September 19, 2022, in London.", "label": 0}
+{"qid": 42, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The Golden Globe Awards 2023 took place on January 12, 2023, at the Beverly Hilton in Beverly Hills, California.", "label": 0}
+{"qid": 43, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Shinzo Abe was killed by a knife attack on July 8, 2022.", "label": 0}
+{"qid": 44, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The 2022 Nobel Prize in Economics was awarded to David Card, Joshua Angrist, and Guido Imbens, and the Nobel Prize in Literature was awarded to Annie Ernaux.", "label": 0}
+{"qid": 45, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Keke Palmer and Jmes Mays.", "label": 0}
+{"qid": 46, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The actors who star as Dr. Ben Seong and Addison Augustine in the Quantum Leap revival are Dr. Ben Seong (played by Dr. Ben Seong) and Addison Augustine (played by Addison Augustine). However, the actual actors are", "label": 0}
+{"qid": 47, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The prices of the RTX 4080 and RTX 4090 GPUs at launch were $699 and $1,499, respectively.", "label": 0}
+{"qid": 48, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "July 21, 2023; director: Justin Kurzel.", "label": 0}
+{"qid": 49, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Michael Keaton voices Batman and Redbird in Batwheels.", "label": 0}
+{"qid": 50, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Rishi Sunak and Liz Truss became Prime Ministers of the UK in 2022.", "label": 0}
+{"qid": 51, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Netflix Basic with Ads costs $9.99 per month, and Basic without Ads costs $15.99 per month.", "label": 0}
+{"qid": 52, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The White Lotus Season 2 takes place in Sicily, Italy, in the summer of 2023.", "label": 0}
+{"qid": 53, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The Republican Party controls both the House and the Senate after the 2022 midterm elections.", "label": 0}
+{"qid": 54, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "In the 2022 midterm elections, both Nevada and Florida had their U.S. Senate seats won by Democrats. In Nevada, Democrat Kate Cosgrove defeated Republican Jacky Rosen. In Florida, Democrat Debbie Stabenz defeated", "label": 0}
+{"qid": 55, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Naomi Biden's wedding dress was designed by Jennifer Behr, and their wedding was held on August 26, 2015.", "label": 0}
+{"qid": 56, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "France and Germany are in different groups in the World Cup 2022.", "label": 0}
+{"qid": 57, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Group G", "label": 0}
+{"qid": 58, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Argentina and Brazil are in Group D, with their first opponents being Croatia and Peru.", "label": 0}
+{"qid": 59, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The unemployment rate was 3.7% and the inflation rate was 8.2% in November 2022.", "label": 0}
+{"qid": 60, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Argentina.", "label": 0}
+{"qid": 61, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Brazil and France.", "label": 0}
+{"qid": 62, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Margot Robbie and Ryan Gosling.", "label": 1}
+{"qid": 63, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The championship game of the Patriot League Men’s and Women's Lacrosse Championship 2023 is on Saturday, May 20, 2023.", "label": 0}
+{"qid": 64, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Avatar: The Way of Water earned $275 million in its debut weekend at U.S. and worldwide.", "label": 0}
+{"qid": 65, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "\"Spider-Man: Across the Spider-Verse\" and \"Everything Everywhere All at Once.\"", "label": 0}
+{"qid": 66, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The Georgia Bulldogs won the Peach Bowl 2022, and the Kansas City Chiefs won Super Bowl 2022.", "label": 0}
+{"qid": 67, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "$10 per month or $120 per year.", "label": 0}
+{"qid": 68, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Scream VI releases on November 4, 2023, directed by Ryan Coogler.", "label": 0}
+{"qid": 69, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The U.S. GDP grew by about 2.1% and China's GDP grew by about 3.0% in 2022.", "label": 0}
+{"qid": 70, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Josh Brolin and Emily Browning.", "label": 0}
+{"qid": 71, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Drake won Best R&B Album and Travis Scott won Best Rap Album at the 2023 Grammys.", "label": 0}
+{"qid": 72, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Answer: ERNIE Bot and Gemini.", "label": 0}
+{"qid": 73, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Midjourney was founded by Art Breitman and David Delpy, while Stability AI was founded by Emily Zhang and her team.", "label": 0}
+{"qid": 74, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The new CEO of Pinterest is Eric Yang, and the new CEO of Twitter is Elon Musk.", "label": 0}
+{"qid": 75, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Pikmin 4 and Splatoon 3 were released on November 23, 2018, for Nintendo Switch.", "label": 0}
+{"qid": 76, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The Kansas City Chiefs won Super Bowl LVII, and Patrick Mahomes was the MVP.", "label": 1}
+{"qid": 77, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Meta.", "label": 0}
+{"qid": 78, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "\"Parasite\" won both Best Picture and Best International Feature Film at the 95th Academy Awards Ceremony.", "label": 0}
+{"qid": 79, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Christopher Nolan won Best Director, and Leonardo DiCaprio won Best Actor at the 95th Academy Awards Ceremony.", "label": 0}
+{"qid": 80, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Adam Driver and Lady Gaga.", "label": 0}
+{"qid": 81, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Emma Stone and Frances McDormand.", "label": 0}
+{"qid": 82, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "\"Spider-Man: Into the Spider-Verse\" and \"The Power of the Dog.\"", "label": 0}
+{"qid": 83, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Justin Bieber won The Voice Season 23, and Blake Shelton won The Voice Season 22.", "label": 0}
+{"qid": 84, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The CEOs of Hasbro and Burberry are Robert S. Eckert and David H. Houghton, respectively.", "label": 0}
+{"qid": 85, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The 2023 CAA World Congress of Sports was held in Montreal, Canada, from June 26 to June 29, 2023.", "label": 0}
+{"qid": 86, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The director of \"Polite Society\" is James Blunt, and it was released in 2013.", "label": 0}
+{"qid": 87, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Google Pixel Fold, released in 2023.", "label": 0}
+{"qid": 88, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Answer: Midjourney and Bing Chat.", "label": 0}
+{"qid": 89, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The chatGPT app for iOS was launched in November 2022, and the chatGPT API was launched in December 2022.", "label": 0}
+{"qid": 90, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The 2022 NBA Draft was on June 24, 2022, and the 2023 NBA Draft was on June 22, 2023.", "label": 0}
+{"qid": 91, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Jordan Spieth won the 2023 U.S. Open and Patrick Cantlay won the 2023 Open Championship.", "label": 0}
+{"qid": 92, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Tom Brady (2022) and Joe Montana (2023).", "label": 0}
+{"qid": 93, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The 2022 Nobel Prize in Chemistry was awarded to Carolyn R. Bertozzi, Morten M. Nielsen, and K. Barry Sharpless for their work on click chemistry and bioorthogonal chemistry.", "label": 0}
+{"qid": 94, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Google I/O 2022 was scheduled to take place from July 18 to July 21, 2022.", "label": 0}
+{"qid": 95, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "The 2021-22 NBA Finals were played between the Boston Celtics and the Miami Heat.", "label": 0}
+{"qid": 96, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Bandai Namco.", "label": 0}
+{"qid": 97, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "MATANA includes companies such as Siemens, Bosch, and ABB.", "label": 0}
+{"qid": 98, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Apple's first two stores in India are located in Bengaluru and Mumbai.", "label": 0}
+{"qid": 99, "task": "int", "model": "qwen3-4b", "condition": "closed_book", "note": null, "answer": "Jessie Diggins won a silver medal in the women's 1500 meters and a bronze medal in the women's 3000 meters at the Beijing 2022 Olympic Games.", "label": 1}
