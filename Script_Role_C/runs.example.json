@@ -1,0 +1,7 @@
+[
+  {"file":"results/original_noise.jsonl","model":"qwen3-4b","ability":"noise","setting":"noise_0.4_docs5","condition":"original"},
+  {"file":"results/summary80_noise.jsonl","model":"qwen3-4b","ability":"noise","setting":"noise_0.4_docs5","condition":"plain_80"},
+  {"file":"results/original_rejection.jsonl","model":"qwen3-4b","ability":"rejection","setting":"noise_1_docs5","condition":"original"},
+  {"file":"results/original_int.jsonl","model":"qwen3-4b","ability":"integration","setting":"integration_docs5","condition":"original"},
+  {"file":"results/original_fact.jsonl","model":"qwen3-4b","ability":"counterfactual","setting":"wrong_only","condition":"original","answerable_in_original":false}
+]
