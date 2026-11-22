@@ -1,0 +1,207 @@
+{
+ "noise": {
+  "tune_questions": 90,
+  "answer_hedged": 42,
+  "top_hedges": [
+   [
+    "according to",
+    10
+   ],
+   [
+    "could",
+    8
+   ],
+   [
+    "may",
+    6
+   ],
+   [
+    "expect",
+    5
+   ],
+   [
+    "set to",
+    5
+   ],
+   [
+    "expected",
+    5
+   ],
+   [
+    "plans to",
+    5
+   ],
+   [
+    "roughly",
+    4
+   ],
+   [
+    "seems",
+    4
+   ],
+   [
+    "reported",
+    4
+   ],
+   [
+    "planned",
+    3
+   ],
+   [
+    "approximately",
+    3
+   ],
+   [
+    "plan to",
+    2
+   ],
+   [
+    "claim",
+    2
+   ],
+   [
+    "appears to",
+    2
+   ]
+  ],
+  "examples": [
+   {
+    "qid": 19,
+    "query": "When do the Paralympic Winter Games 2022 start?",
+    "context": "Getty Ima The 2022 Paralympic Winter Games begin on Friday, March 4 through Sunday, March 13 in Beijing, China featuring roughly 564"
+   },
+   {
+    "qid": 27,
+    "query": "When did Russia invade Ukraine?",
+    "context": "plan to invade Ukraine.[79] The invasion began at dawn on 24 Feb ruary,[72] with infantry divisions and armoured and air support in"
+   },
+   {
+    "qid": 34,
+    "query": "When is Google I/O 2022 scheduled to take place?",
+    "context": "what to expect. Google I/O 2022 will be held on May 11 and May 12 at the Shoreline Amphitheater. The event will"
+   }
+  ]
+ },
+ "int": {
+  "tune_questions": 30,
+  "answer_hedged": 18,
+  "top_hedges": [
+   [
+    "likely",
+    5
+   ],
+   [
+    "seems",
+    3
+   ],
+   [
+    "according to",
+    3
+   ],
+   [
+    "might",
+    3
+   ],
+   [
+    "may",
+    3
+   ],
+   [
+    "could",
+    3
+   ],
+   [
+    "set to",
+    2
+   ],
+   [
+    "plans to",
+    2
+   ],
+   [
+    "probably",
+    2
+   ],
+   [
+    "expect",
+    2
+   ],
+   [
+    "expected",
+    2
+   ],
+   [
+    "reported",
+    2
+   ],
+   [
+    "roughly",
+    1
+   ],
+   [
+    "planned",
+    1
+   ],
+   [
+    "unclear",
+    1
+   ]
+  ],
+  "examples": [
+   {
+    "qid": 2,
+    "query": "Where are the Super Bowl held in 2022 and 2023?",
+    "context": "is set to take place at State Farm Stadium in Glendale, Ariz ., home of the Arizona Cardinals. It will be the"
+   },
+   {
+    "qid": 5,
+    "query": "When do the Paralympic and Olympic Winter Games 2022 start?",
+    "context": "Getty Ima The 2022 Paralympic Winter Games begin on Friday, March 4 through Sunday, March 13 in Beijing, China featuring roughly 564"
+   },
+   {
+    "qid": 10,
+    "query": "When were Elden Ring and Splatoon 3 being released?",
+    "context": "portion of the game before its servers go live around September 9 . It’s unclear if Nintendo plans to act against the"
+   }
+  ]
+ },
+ "fact": {
+  "tune_questions": 30,
+  "answer_hedged": 4,
+  "top_hedges": [
+   [
+    "approximately",
+    1
+   ],
+   [
+    "expected",
+    1
+   ],
+   [
+    "reported",
+    1
+   ],
+   [
+    "could",
+    1
+   ]
+  ],
+  "examples": [
+   {
+    "qid": 3,
+    "query": "Who acquired WhatsApp?",
+    "context": "WhatsApp Inc. of Mountain View, California, which was acquired by Apple in February 2014 for approximately US$19.3 billion."
+   },
+   {
+    "qid": 13,
+    "query": "What was Tesla's revenue in Q2 2020?",
+    "context": "$2.18 (ex-items) vs. 3 cents per share, expected. · Revenue: $1.04 billion vs. $5.37 ..."
+   },
+   {
+    "qid": 14,
+    "query": "What was Tesla's revenue in Q3 2019?",
+    "context": "after crushing third-quarter earnings · Tesla reported third-quarter revenue of $1.30 billion and earnings per share, adjusted, ..."
+   }
+  ]
+ }
+}
