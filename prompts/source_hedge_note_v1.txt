@@ -1,0 +1,16 @@
+Read the documents below and write memory notes about them. You will NOT see the question these notes will be used for later, so keep every fact that could matter.
+
+Write one fact per line, in exactly this format:
+<fact> | source: doc <number> | hedged: yes or no
+
+Rules:
+- Copy names, numbers and dates exactly as the document writes them.
+- If the document marks a fact as uncertain, planned or second-hand (for example "reportedly", "expected to", "plans to", "may", "according to"), keep that wording inside the fact and write "hedged: yes".
+- If two documents disagree, write both facts, each with its own source. Do not pick one.
+- Only write facts that are in the documents. Do not add anything you know yourself.
+- Write at most {max_facts} lines.
+
+Documents:
+{docs}
+
+Notes:
