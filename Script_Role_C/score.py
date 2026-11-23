@@ -71,7 +71,12 @@ def match(text, gold):
 def refusal(text):
     s = " ".join(text.lower().replace("’", "'").split()).strip(" .!?:")
     s = re.sub(r"^(?:sorry|i'm sorry|i am sorry)[,.:! ]+", "", s)
-    return s in PHRASES, any(p in s for p in PHRASES) and s not in PHRASES
+    terminal = re.search(
+        r"(?:^|[.!?:]\s+|\btherefore,?\s+|\bnot provided in the documents?,\s+)"
+        r"i (?:cannot|can not|can't) answer the question because of "
+        r"(?:the )?insufficient information in (?:the )?documents$", s)
+    strict = s in PHRASES or bool(terminal)
+    return strict, not strict and any(p in s for p in PHRASES)
 
 def metrics(ability, text, gold, supported):
     refuse, ambiguous = refusal(text)
