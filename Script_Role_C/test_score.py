@@ -7,6 +7,15 @@ from score import MODELS, match, metrics, score
 
 
 class ScoringTests(unittest.TestCase):
+    def test_terminal_rgb_refusal(self):
+        from score import refusal
+        template = "I can not answer the question because of the insufficient information in documents."
+        self.assertTrue(refusal(template)[0])
+        self.assertTrue(refusal("The date is missing. Therefore, " + template)[0])
+        self.assertTrue(refusal("Since this is not provided in the document, " + template)[0])
+        self.assertFalse(refusal(template + " My answer is June.")[0])
+        self.assertFalse(refusal('The instructions say "' + template + '"')[0])
+
     def test_refusal_depends_on_evidence(self):
         text = "Sorry, I don’t know."
         self.assertEqual(metrics("rejection", text, "Paris", False)[0], {"correct_refusal_rate": 1})
