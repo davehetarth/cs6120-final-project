@@ -1,0 +1,2 @@
+# stop pip from upgrading torch (newer versions don't work with Explorer's GPU driver)
+torch==2.5.1

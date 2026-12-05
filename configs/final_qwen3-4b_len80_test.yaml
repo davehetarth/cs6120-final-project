@@ -1,0 +1,4 @@
+# FINAL run on the test split - only after the prompts are frozen
+model: qwen3-4b
+lengths: [80]
+split: test

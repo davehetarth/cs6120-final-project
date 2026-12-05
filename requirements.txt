@@ -1,0 +1,6 @@
+# torch is installed separately (Colab has it; on Explorer, explorer/setup_env.sh installs a CUDA 12.1 build).
+transformers>=4.56,<5     # 4.56+ for the dtype= argument; v5 needs a newer PyTorch than Explorer's driver allows
+accelerate
+bitsandbytes              # 4-bit loading for the 8B models
+pyyaml
+numpy

@@ -1,0 +1,4 @@
+# baseline: qwen3-4b answering from the original documents
+model: qwen3-4b
+condition: original
+split: tune

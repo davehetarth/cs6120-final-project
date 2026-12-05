@@ -1,0 +1,6 @@
+# baseline: qwen3-8b (4-bit) answering from the original documents
+model: qwen3-8b
+condition: original
+split: tune
+load_4bit: true
+batch_size: 4

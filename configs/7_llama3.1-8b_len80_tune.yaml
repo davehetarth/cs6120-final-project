@@ -1,0 +1,6 @@
+# llama 3.1 8B (needs hugging face approval)
+model: llama3.1-8b
+lengths: [80]
+split: tune
+load_4bit: true
+batch_size: 4

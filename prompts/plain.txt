@@ -1,0 +1,4 @@
+Summarize the documents below in at most {WORDS} words. You will not see these documents again, so write the summary as a note you can rely on later to answer questions about them. Output only the note.
+
+Documents:
+{DOCS}

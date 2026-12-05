@@ -1,0 +1,5 @@
+# summarize the note a second time (round 2)
+model: qwen3-4b
+lengths: [80]
+rounds: 2
+split: tune

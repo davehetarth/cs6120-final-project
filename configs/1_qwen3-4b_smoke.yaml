@@ -1,0 +1,5 @@
+# quick GPU test, 5 questions per task
+model: qwen3-4b
+lengths: [80]
+limit: 5
+out_dir: results/smoke

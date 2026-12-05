@@ -1,0 +1,6 @@
+# quick test with the mock model, no GPU
+model: mock
+lengths: [30, 80]
+rounds: 2
+limit: 3
+out_dir: results/smoke

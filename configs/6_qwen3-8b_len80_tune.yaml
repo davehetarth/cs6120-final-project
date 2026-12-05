@@ -1,0 +1,6 @@
+# qwen3-8b, 80-word notes (4-bit to fit the GPU)
+model: qwen3-8b
+lengths: [80]
+split: tune
+load_4bit: true
+batch_size: 4

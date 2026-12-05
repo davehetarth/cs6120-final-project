@@ -1,0 +1,4 @@
+# qwen3-1.7b, 80-word notes
+model: qwen3-1.7b
+lengths: [80]
+split: tune

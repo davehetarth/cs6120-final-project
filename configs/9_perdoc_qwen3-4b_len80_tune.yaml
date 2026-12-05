@@ -1,0 +1,5 @@
+# one ~16-word note per document, joined into one 80-word note
+model: qwen3-4b
+note_format: per_doc
+lengths: [80]
+split: tune

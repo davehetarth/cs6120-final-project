@@ -1,0 +1,4 @@
+# main run: qwen3-4b, 80-word notes, tune split
+model: qwen3-4b
+lengths: [80]
+split: tune

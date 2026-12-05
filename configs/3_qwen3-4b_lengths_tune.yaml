@@ -1,0 +1,4 @@
+# 30 / 80 / 150-word notes (80 is reused from the main run)
+model: qwen3-4b
+lengths: [30, 80, 150]
+split: tune

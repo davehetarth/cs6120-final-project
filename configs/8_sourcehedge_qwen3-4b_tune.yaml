@@ -1,0 +1,9 @@
+# Arvind's format: one fact per line, max 6 lines
+# (his proposed comparison: noise 0/0.4/0.8 + integration)
+model: qwen3-4b
+note_format: source_hedge_note_v1
+max_facts: 6
+lengths: [80]
+split: tune
+tasks: [noise, integration]
+noise_rates: {noise: [0.0, 0.4, 0.8]}

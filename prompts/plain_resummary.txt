@@ -1,0 +1,4 @@
+Summarize the note below in at most {WORDS} words. You will not see the original note again, so write the summary as a note you can rely on later to answer questions about it. Output only the new note.
+
+Note:
+{NOTE}

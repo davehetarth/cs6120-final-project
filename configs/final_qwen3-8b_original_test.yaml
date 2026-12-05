@@ -1,0 +1,6 @@
+# FINAL run on the test split - only after the prompts are frozen
+model: qwen3-8b
+condition: original
+split: test
+load_4bit: true
+batch_size: 4
