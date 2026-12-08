@@ -10,7 +10,8 @@ Memory agents often keep a short note instead of the documents they read, and an
 2. **Closed book check.** `closed_book.py` asks four models every question with no documents. Output: `results/*_closedbook_*.jsonl` and `results/knew_it.csv`, which marks the questions each model already knew.
 3. **Original and note runs.** `ragmem/run_summary.py` builds RGB's five documents for each question, then either answers from them, which is the baseline, or first writes a note and answers from the note. Each run is set by a file in `configs` and launched on the Explorer cluster with `explorer/run.sbatch`. `ragmem/check_run.py` verifies every finished run. Output: `results/MODEL_CONDITION_SPLIT.jsonl`, for example `results/qwen3-4b_len80_test.jsonl`.
 4. **Scoring.** `Script_Role_C/paired_test.py` compares the original and note runs on the same questions with paired bootstrap intervals, and `Script_Role_C/build_final_table.py` combines both models. Output: `Script_Role_C/outputs/final/`, including `FINAL_TABLE.csv` and `FINAL_RESULTS.md`.
-5. **Hedge analysis.** `hedges.py` and `hedge_survival.py` check whether notes keep uncertainty words such as "reportedly" from the documents. Output: `results/hedge_stats_tune.json`, `results/*_hedges*.jsonl` and `results/ROLE_D_findings.md`.
+5. **Retention and other note analyses.** `ragmem/paper_numbers.py` reads the saved test runs and recomputes the paper numbers that come from the notes themselves: how often a note still contains the gold answer, accuracy split by that, how answers were lost, integration parts kept, closed book rates, known versus unknown questions, the planted fact counts in the one pager and the example notes. Output: `results/paper_numbers.txt`.
+6. **Hedge analysis.** `hedges.py` and `hedge_survival.py` check whether notes keep uncertainty words such as "reportedly" from the documents. Output: `results/hedge_stats_tune.json`, `results/*_hedges*.jsonl` and `results/ROLE_D_findings.md`.
 
 ## Repository map
 
@@ -20,13 +21,13 @@ Memory agents often keep a short note instead of the documents they read, and an
 | `DECISIONS.md` | decisions the team froze, such as data files and split rules |
 | `make_split.py` | made the split, step 1 |
 | `closed_book.py` | closed book check, step 2 |
-| `ragmem/` | the original and note pipeline, step 3. `run_summary.py` runs it, `notes.py` writes notes, `check_run.py` verifies a run, `data.py` loads RGB and picks documents, `scoring.py` applies RGB's rule, `models.py` loads the models, `contexts.py` builds the answer prompt, `add_docs.py` added documents to early result files |
+| `ragmem/` | the original and note pipeline, step 3. `run_summary.py` runs it, `notes.py` writes notes, `check_run.py` verifies a run, `data.py` loads RGB and picks documents, `scoring.py` applies RGB's rule, `models.py` loads the models, `contexts.py` builds the answer prompt, `add_docs.py` added documents to early result files, `paper_numbers.py` recomputes the note analyses, step 5 |
 | `prompts/` | the note prompts. `plain.txt` is the 80 word note used in the paper |
 | `configs/` | one file per run. The four `final_*_test.yaml` files are the test runs in the paper |
 | `explorer/` | cluster scripts: `setup_env.sh` installs everything once, `env.sh` is loaded before each run, `run.sbatch` is the batch job |
 | `EXPLORER.md` | step by step instructions for running on Explorer |
 | `Script_Role_C/` | scoring and the final tables, step 4. See `Script_Role_C/README.md` |
-| `hedges.py`, `hedge_survival.py` | hedge analysis, step 5 |
+| `hedges.py`, `hedge_survival.py` | hedge analysis, step 6 |
 | `results/` | all model outputs and the closed book table. See `results/README.md` |
 | `tests/test_role_a.py` | tests for the pipeline in `ragmem`, no GPU needed |
 | `logs/` | batch job logs are written here on the cluster |
@@ -57,6 +58,14 @@ All model outputs are in `results`, so the main comparison can be recomputed wit
     python Script_Role_C/build_final_table.py reproduced
 
 Compare `reproduced/FINAL_TABLE.csv` with `Script_Role_C/outputs/final/FINAL_TABLE.csv`. Adding `--gold-dir third_party/RGB/data` to `paired_test.py` regrades every answer against RGB's gold answers.
+
+### Note analyses, no GPU needed
+
+Needs RGB in `third_party/RGB/data`. From the repository root:
+
+    python -m ragmem.paper_numbers --out results/paper_numbers.txt
+
+This gives Figure 2, Tables 3, 4, 5 and 7, the integration parts kept, the known versus unknown numbers and the one pager's Table 9. On Explorer, run it on a compute node, since the login node stops it for using too much memory.
 
 ### Rerunning the models
 

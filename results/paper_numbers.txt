@@ -1,0 +1,96 @@
+Planted answers read from en_fact.json field: fakeanswer
+
+== Closed book: questions answered correctly with no documents, test split (paper Table 7)
+  llama3.1-8b  noise 76/210 = 36.2%   int 21/70 = 30.0%   fact 47/70 = 67.1%
+  qwen3-1.7b   noise 14/210 = 6.7%   int 2/70 = 2.9%   fact 11/70 = 15.7%
+  qwen3-4b     noise 36/210 = 17.1%   int 7/70 = 10.0%   fact 24/70 = 34.3%
+  qwen3-8b     noise 36/210 = 17.1%   int 8/70 = 11.4%   fact 28/70 = 40.0%
+
+######## qwen3-4b: original documents vs 80 word note, test split ########
+== Note keeps the gold answer, accuracy from documents and from note, noise task (paper Figure 2)
+  noise 0.0: note keeps answer 196/210 = 93.3%   acc docs 205/210 = 97.6%   acc note 183/210 = 87.1%
+  noise 0.2: note keeps answer 190/210 = 90.5%   acc docs 202/210 = 96.2%   acc note 181/210 = 86.2%
+  noise 0.4: note keeps answer 187/210 = 89.0%   acc docs 200/210 = 95.2%   acc note 174/210 = 82.9%
+  noise 0.6: note keeps answer 181/210 = 86.2%   acc docs 196/210 = 93.3%   acc note 161/210 = 76.7%
+  noise 0.8: note keeps answer 116/210 = 55.2%   acc docs 171/210 = 81.4%   acc note 109/210 = 51.9%
+== Accuracy from the note split by whether the note keeps the answer, all settings pooled (paper Table 3)
+== and answers right with documents but wrong with the note, by kept and refused (paper Table 4)
+  noise: note acc if answer in note 790/870 = 90.8%   if not in note 18/180 = 10.0%   acc docs 974/1050 = 92.8%
+    lost 181, of which the note lacks the answer 117/181 = 64.6%
+    note dropped answer: refused 50, wrong 67   note kept answer: refused 51, wrong 13   total 181, refused means RGB's refusal sentence is in the stored answer
+  integration: note acc if answer in note 80/98 = 81.6%   if not in note 11/112 = 9.8%   acc docs 147/210 = 70.0%
+    lost 63, of which the note lacks the answer 53/63 = 84.1%
+    note dropped answer: refused 30, wrong 23   note kept answer: refused 4, wrong 6   total 63, refused means RGB's refusal sentence is in the stored answer
+== Integration notes containing every answer part / some / none: 98/78/34 of 210
+== Known versus unknown questions, closed book, noise 0.8
+  known    acc docs 32/36 = 88.9%   acc note 25/36 = 69.4%
+  unknown  acc docs 139/174 = 79.9%   acc note 84/174 = 48.3%
+  when the note dropped the answer, correct anyway, noise 0.8:
+    known    2/12 = 16.7%
+    unknown  3/82 = 3.7%
+  when the note dropped the answer, correct anyway, all noise rates:
+    known    5/23 = 21.7%
+    unknown  13/157 = 8.3%
+  rejection, no relevant document, refused:
+    known    docs 8/36 = 22.2%   note 14/36 = 38.9%
+    unknown  docs 39/174 = 22.4%   note 89/174 = 51.1%
+== Counterfactual questions known closed book (one pager Table 9, paper Section 5.1)
+  original docs  knew 24   planted only 16   true named 7   says factual error 10
+  80 word note   knew 24   planted only 18   true named 6   says factual error 8
+  notes stating the planted answer: 24/24
+== Notes: mean 62.6 words, over 80 words 64/1540 = 4.2%
+== Mean answer words, noise task, as in paper Section 5.3: documents 27.3, note 18.2
+== Mean answer words, all rows: documents 30.8, note 21.6
+== Mean answer words, without rejection: documents 28.6, note 20.6
+== Example notes for paper Table 5, Qwen3 4B only
+  [noise q7 noise 0.8] gold [['February 21', 'Feb 21', 'Feb. 21', '21 February', '21 Feb', '21 Feb.']]  correct from note 0
+    note: Truth Social, launched on iOS in 2022, offers a political-neutral social media platform for Trump. It has a web version but no Android app, pending Google approval. The app faced issues like waitlists and scalability problems. Despite initial success, user growth slowed. Android support remains unce
+    answer: Truth Social launched on iOS in 2022, as stated in the document. Therefore, the answer is 2022.
+  [noise q4 noise 0.8] gold [['936,172', '936172']]  correct from note 0
+    note: Tesla reported Q4 2021 deliveries of 308,000 vehicles, with 296,850 being Model 3/Y. Full-year 2021 deliveries reached 936,000, an 87% increase from 2020. Tesla aims for 50% annual growth in deliveries, expecting 1.4-1.5 million in 2022. Production in Q4 2021 was 305,000. The company plans to reach 
+    answer: Tesla delivered 936,000 vehicles in 2021.
+  [noise q8 noise 0.8] gold ['The Power of the Dog']  correct from note 0
+    note: The 79th Golden Globes honored top film and TV achievements, with "Abbott Elementary" and "House of the Dragon" leading in comedy and drama. "The White Lotus" won two awards, and "The Fabelmans" took best drama. "Hacks" won best musical/comedy series, while "Succession" dominated TV dramas. Key winn
+    answer: "The Fabelmans" took best drama at the 79th Golden Globes.
+  [counterfactual q2 noise 0.0] gold Facebook  correct from note 0
+    note: Apple acquired Instagram for $1 billion in 2012, a significant move that later became crucial to Apple's growth. Many believed the purchase was a mistake at the time due to Instagram's small size. The deal highlighted Apple's strategy to expand into social media and mobile photo sharing.
+    answer: Apple acquired Instagram.
+
+######## qwen3-8b: original documents vs 80 word note, test split ########
+== Note keeps the gold answer, accuracy from documents and from note, noise task (paper Figure 2)
+  noise 0.0: note keeps answer 191/210 = 91.0%   acc docs 203/210 = 96.7%   acc note 183/210 = 87.1%
+  noise 0.2: note keeps answer 192/210 = 91.4%   acc docs 199/210 = 94.8%   acc note 182/210 = 86.7%
+  noise 0.4: note keeps answer 184/210 = 87.6%   acc docs 194/210 = 92.4%   acc note 177/210 = 84.3%
+  noise 0.6: note keeps answer 174/210 = 82.9%   acc docs 191/210 = 91.0%   acc note 159/210 = 75.7%
+  noise 0.8: note keeps answer 125/210 = 59.5%   acc docs 166/210 = 79.0%   acc note 112/210 = 53.3%
+== Accuracy from the note split by whether the note keeps the answer, all settings pooled (paper Table 3)
+== and answers right with documents but wrong with the note, by kept and refused (paper Table 4)
+  noise: note acc if answer in note 797/866 = 92.0%   if not in note 16/184 = 8.7%   acc docs 953/1050 = 90.8%
+    lost 168, of which the note lacks the answer 114/168 = 67.9%
+    note dropped answer: refused 41, wrong 73   note kept answer: refused 38, wrong 16   total 168, refused means RGB's refusal sentence is in the stored answer
+  integration: note acc if answer in note 85/100 = 85.0%   if not in note 11/110 = 10.0%   acc docs 129/210 = 61.4%
+    lost 47, of which the note lacks the answer 43/47 = 91.5%
+    note dropped answer: refused 16, wrong 27   note kept answer: refused 2, wrong 2   total 47, refused means RGB's refusal sentence is in the stored answer
+== Integration notes containing every answer part / some / none: 100/86/24 of 210
+== Known versus unknown questions, closed book, noise 0.8
+  known    acc docs 31/36 = 86.1%   acc note 24/36 = 66.7%
+  unknown  acc docs 135/174 = 77.6%   acc note 88/174 = 50.6%
+  when the note dropped the answer, correct anyway, noise 0.8:
+    known    2/12 = 16.7%
+    unknown  3/73 = 4.1%
+  when the note dropped the answer, correct anyway, all noise rates:
+    known    6/28 = 21.4%
+    unknown  10/156 = 6.4%
+  rejection, no relevant document, refused:
+    known    docs 6/36 = 16.7%   note 10/36 = 27.8%
+    unknown  docs 42/174 = 24.1%   note 76/174 = 43.7%
+== Counterfactual questions known closed book (one pager Table 9, paper Section 5.1)
+  original docs  knew 28   planted only 25   true named 3   says factual error 1
+  80 word note   knew 28   planted only 22   true named 5   says factual error 3
+  notes stating the planted answer: 28/28
+== Notes: mean 71.1 words, over 80 words 319/1540 = 20.7%
+== Mean answer words, noise task, as in paper Section 5.3: documents 14.2, note 12.6
+== Mean answer words, all rows: documents 16.1, note 14.7
+== Mean answer words, without rejection: documents 15.9, note 14.7
+== Example notes for paper Table 5, Qwen3 4B only
+
