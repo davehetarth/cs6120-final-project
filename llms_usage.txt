@@ -1,0 +1,18 @@
+LLM usage
+
+
+Abhimanyu Bhasin, Role A
+Used llm to help plan the pipeline and to re write some of the code in ragmem, the tests in tests/test_role_a.py, and to debug the cluster setup.
+Jingqi's scorer regraded all answers independently and matched ragmem/paper_numbers.py reproduced the paper's numbers from the final results and I read sample notes and answers by hand after each run.
+
+Hetarth Siddharth Dave, Role B
+Used an LLM to help check after making them make_split.py and closed_book.py and to structure the slides. I checked it by confirming the split has the expected 90/210, 30/70 and 30/70 questions per task with no overlap, rerunning the closed book table, and reading a sample of the closed book answers against RGB's gold answers.
+
+Jingqi Cao, Role C
+Used an LLM to help write and debug the scoring scripts in Script_Role_C. I checked it with the unit tests in test_score.py, by regrading every answer against RGB's gold answers and comparing with the stored labels, and by reviewing the refusal and detection cases flagged in the review sheets.
+
+Arvind Dharmesh Parekh, Role D
+Used an LLM to check hedges.py and hedge_survival.py. 
+
+Write up and one pager
+We used an LLM to help with LaTeX formatting, tables and wording. Every number in the paper was checked against our result files, using Script_Role_C and ragmem/paper_numbers.py, and every citation can be checked against the original paper.
