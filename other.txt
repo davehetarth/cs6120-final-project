@@ -1,0 +1,9 @@
+Other information
+
+1. The RGB data is not stored in this repository. explorer/setup_env.sh downloads it from https://github.com/chen700564/RGB into third_party/RGB. The frozen tune and test split of question ids is in splits/split_30_70.json.
+
+2. The models are downloaded from Hugging Face when a run starts: Qwen/Qwen3-1.7B, Qwen/Qwen3-4B, Qwen/Qwen3-8B and meta-llama/Llama-3.1-8B-Instruct. None of them were trained or fine tuned by us.
+
+3. The original document and note runs behind the paper were done on Northeastern's Explorer cluster, see EXPLORER.md. Batch job logs are written to the logs folder on the cluster and are not part of the repository. Every run's log ended with ALL CHECKS PASSED from ragmem/check_run.py.
+
+4. No notebooks are submitted. An early Colab launcher notebook was removed because no result was produced with it.

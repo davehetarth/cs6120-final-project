@@ -9,7 +9,6 @@
 - original : RGB's sampled documents, unchanged (the RGB baseline)
 - none     : no documents at all (closed-book / "does it already know?" check)
 - summary  : a note written from the documents by a summarizer model (notes.py, run_summary.py)
-- notes    : TODO week 3 -- the source-and-maybe structured note format
 
 To add a condition: write a function (query, docs) -> list[str] and register it in CONDITIONS.
 Returning an empty list means closed-book.

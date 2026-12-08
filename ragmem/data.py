@@ -1,12 +1,11 @@
 # Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
 # What it does: loads RGB's English data and picks each question's 5 documents with RGB's own
-#   sampling code, ported from RGB's evalue.py with seed 2333 for every question. The split
-#   functions at the bottom are not used; the split comes from splits/split_30_70.json, made
-#   by make_split.py.
+#   sampling code, ported from RGB's evalue.py with seed 2333 for every question. The tune and
+#   test split comes from splits/split_30_70.json, made by make_split.py.
 # Output: none, this is a helper.
 # Pipeline: first step of every run, used by run_summary.py and add_docs.py.
 
-"""RGB data loading, document sampling (ported verbatim from RGB's evalue.py), and the frozen 30/70 split."""
+"""RGB data loading and document sampling (ported verbatim from RGB's evalue.py)."""
 import json
 import math
 import random
@@ -14,8 +13,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "third_party" / "RGB" / "data"
-SPLIT_FILE = ROOT / "splits" / "split_30_70.json"
-SPLIT_SEED = 6120
 
 # The four RGB abilities -> which data file they use and the default noise settings.
 TASKS = {
@@ -29,32 +26,6 @@ TASKS = {
 def load(name):
     with open(DATA_DIR / f"{name}.json", encoding="utf-8") as f:
         return [json.loads(line) for line in f if line.strip()]
-
-
-def make_split(dev_frac=0.3, seed=SPLIT_SEED):
-    """Per data file, shuffle ids with a fixed seed and put the first 30% in 'dev'."""
-    split = {}
-    for name in sorted({t["file"] for t in TASKS.values()}):
-        ids = sorted(r["id"] for r in load(name))
-        random.Random(seed).shuffle(ids)
-        k = round(len(ids) * dev_frac)
-        split[name] = {"dev": sorted(ids[:k]), "test": sorted(ids[k:])}
-    return split
-
-
-def get_split():
-    """Load the frozen split, creating it on first use. Commit splits/ so everyone uses the same one."""
-    if not SPLIT_FILE.exists():
-        SPLIT_FILE.parent.mkdir(parents=True, exist_ok=True)
-        SPLIT_FILE.write_text(json.dumps(make_split(), indent=1))
-    return json.loads(SPLIT_FILE.read_text())
-
-
-def select(instances, name, split):
-    if split == "all":
-        return instances
-    keep = set(get_split()[name][split])
-    return [r for r in instances if r["id"] in keep]
 
 
 def processdata(instance, noise_rate, passage_num, filename, correct_rate=0):
