@@ -1,24 +1,35 @@
 # Role C: scoring and results
 
-Run the commands **from the team repository root** with Python 3.9 or newer. Standard library only. No GPU or API key needed.
+## Reproduce the final held-out table
 
-## Available today
+Run from the repository root with Python 3.9 or later. Only the standard library is needed. Inputs: four test JSONLs in results/, results/knew_it.csv and splits/split_30_70.json. No GPU or new inference is required.
 
-    python role_c/score.py inventory
+```sh
+python Script_Role_C/paired_test.py results/qwen3-4b_original_test.jsonl results/qwen3-4b_len80_test.jsonl --root . --out reproduced/4b
+python Script_Role_C/paired_test.py results/qwen3-8b_original_test.jsonl results/qwen3-8b_len80_test.jsonl --root . --out reproduced/8b
+python Script_Role_C/build_final_table.py reproduced
+```
 
-This checks B's question keys against the frozen split for all four models. It writes only tuning-set counts to `role_c/outputs/tune_inventory.csv`. These counts describe B's closed-book labels, not RAG accuracy. The CSV supplied here was generated using the team's files.
+Compare reproduced/FINAL_TABLE.csv with [the submitted table](outputs/final/FINAL_TABLE.csv). Read [the results](outputs/final/FINAL_RESULTS.md) for denominators and limitations. Accuracy uses the correctness flags supplied with these runs. Review worksheets are not completed human annotations.
+
+## Earlier development tools (separate from final evaluation)
+
+
+    python Script_Role_C/score.py inventory
+
+This checks B's question keys against the frozen split for all four models. It writes only tuning-set counts to `Script_Role_C/outputs/tune_inventory.csv`. These counts describe B's closed-book labels, not RAG accuracy. The CSV supplied here was generated using the team's files.
 
 ## When document or summary predictions arrive
 
 1. Restore original English RGB files under `third_party/RGB/data/`: en.json (noise and rejection), en_int.json (integration), en_fact.json (counterfactual). Gold labels come from these files, never from the model outputs.
-2. Copy `role_c/runs.example.json` to `role_c/runs.json`. Example filenames are placeholders, not completed experiments. Register only runs actually available. An original-only manifest works. Paths are relative to the repository root. For a mixed file, add a row selector such as `"select":{"condition":"plain_80","noise_rate":0.4}` to its manifest entry. Verify settings against the run config. For comparison, use the same model, evidence mix, prompts for answering, document selection and question IDs; vary only the note condition. Use distinct settings for different noise ratios or evidence selection. Do not register one unfiltered file as two conditions. Condition `original` denotes the baseline. A summary condition can be named `plain_80`, etc.
+2. Copy `Script_Role_C/runs.example.json` to `Script_Role_C/runs.json`. Example filenames are placeholders, not completed experiments. Register only runs actually available. An original-only manifest works. Paths are relative to the repository root. For a mixed file, add a row selector such as `"select":{"condition":"plain_80","noise_rate":0.4}` to its manifest entry. Verify settings against the run config. For comparison, use the same model, evidence mix, prompts for answering, document selection and question IDs; vary only the note condition. Use distinct settings for different noise ratios or evidence selection. Do not register one unfiltered file as two conditions. Condition `original` denotes the baseline. A summary condition can be named `plain_80`, etc.
 3. Accepted rows: team format `qid,answer` (answer is the prediction) or RGB output format `id,prediction`. Optional row model/task must agree with the manifest. No labels from these files are used. Preserve raw model answers. An empty response is a run error to inspect, not an automatic refusal.
 4. Develop on tune and check ambiguous answers manually. For a small pilot add `--partial`. When the rules are frozen, run test once for the paper:
 
-        python role_c/score.py score role_c/runs.json --split tune
-        python role_c/score.py score role_c/runs.json --split test
+        python Script_Role_C/score.py score Script_Role_C/runs.json --split tune
+        python Script_Role_C/score.py score Script_Role_C/runs.json --split test
 
-Each run of the command rebuilds the split report from its manifest; keep *all* desired entries in the manifest. Outputs go to `role_c/outputs/tune/`, `tune_pilot/`, or `test/`. Only the selected split's predictions are scored. Non-pilot runs require complete coverage for each registered condition. Inspect the run log before making any claim about model/ability coverage; a manifest covering only noise cannot answer questions about all four abilities.
+Each run of the command rebuilds the split report from its manifest; keep *all* desired entries in the manifest. Outputs go to `Script_Role_C/outputs/tune/`, `tune_pilot/`, or `test/`. Only the selected split's predictions are scored. Non-pilot runs require complete coverage for each registered condition. Inspect the run log before making any claim about model/ability coverage; a manifest covering only noise cannot answer questions about all four abilities.
 
 ## Metrics and draft decisions
 
@@ -34,7 +45,7 @@ Source: [RGB evaluator](https://github.com/chen700564/RGB/blob/master/evalue.py)
 
 ## Verification
 
-    python -m unittest discover -s role_c -p "test_*.py" -v
+    python -m unittest discover -s Script_Role_C -p "test_*.py" -v
 
 Tests create temporary synthetic records. They are never included in experiment results.
 

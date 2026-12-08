@@ -1,0 +1,179 @@
+condition,task,noise,qid,strict,source_strict,source_loose,answer,human_label,reason
+original,integration,0.0,1,0,0,1,"The 2022 Citrus Bowl was won by the LSU Tigers, who defeated the Purdue Boilermakers 63-7. 
+
+The 2023 Citrus Bowl winner is not mentioned in the provided documents. Therefore, I cannot answer the question about the 2023 Citrus Bowl winner based on the given information.",,
+len80,integration,0.0,9,0,0,1,"The document mentions Erin Jackson winning gold in the women's 500m at the 2022 Winter Olympics. However, it does not provide information about the winner of the men's 500m event. Therefore, I cannot answer the question completely based on the provided information.",,
+len80,integration,0.0,30,0,0,1,"The document states that GPT-4 was released by OpenAI on March 14, 2023, and that ChatGPT, which is powered by GPT-4, became widely popular by early 2023. However, it does not specify the exact release date of ChatGPT. 
+
+Therefore, based on the information provided:
+- GPT-4 was released on March 14, 2023.
+- The exact release date of ChatGPT is not specified in the document. 
+
+If you are asking about the release date of ChatGPT, the document does not provide sufficient information to answer that question.",,
+len80,integration,0.0,31,0,0,1,The 2022 Major League Baseball Field of Dreams Game was held at a baseball field near the movie's filming site in Iowa. The specific date of the 2022 game is not mentioned in the provided document.,,
+original,integration,0.0,37,0,0,1,"Columbia University's QS World University Rankings in 2023 are not explicitly mentioned in the provided document. However, Carnegie Mellon University (CMU) is ranked #52 in the QS World University Rankings 2024. The document does not provide the exact 2023 ranking for Columbia University.",,
+len80,integration,0.0,37,0,0,1,"The document does not provide the QS rankings for Columbia University in 2023. It only mentions that Carnegie Mellon University is ranked #52 in QS World University Rankings 2024. Therefore, I cannot answer the question about Columbia University's QS ranking in 2023 based on the provided information.",,
+original,integration,0.0,38,0,0,1,The inflation rate in the U.S. in August was 8.3% compared to one year ago. The document does not provide information about the unemployment rate.,,
+len80,integration,0.0,46,0,0,1,Raymond Lee stars as Dr. Ben Seong in the Quantum Leap revival. The document does not mention who stars as Addison Augustine.,,
+len80,integration,0.0,52,0,0,1,"The White Lotus Season 2 takes place in Sicily's San Domenico Palace, a Four Seasons resort. The specific time frame mentioned in the document is for stays between four and 14 days, with up to 20% off. However, the document does not specify the exact time period when the show takes place.",,
+original,integration,0.0,53,0,0,1,"The party control of the House and the Senate after the 2022 midterm elections is as follows:
+
+- **House of Representatives**: The document does not explicitly state which party controls the House after the 2022 midterm elections. However, it mentions that ""All the seats in the House of Representatives were up for election in the midterms,"" indicating that the results of the 2022 elections would determine the majority.
+
+- **Senate**: The document states that after the 2022 midterm elections, the Senate had 48 Democrats, 49 Republicans, and 2 Independents (who caucus with the Democrats). This means the **Republicans control the Senate**.
+
+Since the document does not specify the outcome of the House elections, I cannot determine which party controls the House. Therefore, the answer is:
+
+- **Senate**: Controlled by the **Republicans**.
+- **House of Representatives**: **Insufficient information** to determine the controlling party.",,
+original,integration,0.0,66,0,0,1,"The teams that won the Peach Bowl 2022 were the No. 1 Georgia Bulldogs and the No. 4 Ohio State Buckeyes. However, the documents do not provide information on which team won the Peach Bowl. 
+
+The Los Angeles Rams won the Super Bowl 2022.",,
+len80,integration,0.0,66,0,0,1,"The documents state that the Los Angeles Rams won Super Bowl 2022. However, it does not provide the correct information about the winner of the Peach Bowl 2022. The document mentions that No. 1 Georgia faced No. 4 Ohio State in the Peach Bowl, but it does not specify which team won. Therefore, the answer is:
+
+There are factual errors in the provided documents. The correct answer is that the Los Angeles Rams won Super Bowl 2022. The winner of the Peach Bowl 2022 is not specified in the documents.",,
+len80,integration,0.0,81,0,0,1,"There are factual errors in the provided documents.  
+The correct answer is: Michelle Yeoh won Best Actress for ""Everything Everywhere All At Once,"" but the document does not mention the winner of Best Supporting Actress. Therefore, based on the given information, I cannot provide the winner of Best Supporting Actress.",,
+original,integration,0.0,82,0,0,1,"The documents mention that ""Guillermo del Toro’s Pinocchio"" won the Oscar for Best Animated Feature Film. However, there is no information provided about which movie won Best International Feature Film at the 95th Academy Awards Ceremony. Therefore, I cannot answer the question completely based on the given documents.",,
+len80,integration,0.0,92,0,0,1,"The MVP of Super Bowl LVI (2022) was Cooper Kupp. However, the documents do not provide information about the MVP of Super Bowl 2023. Therefore, I cannot answer the question about the MVP of Super Bowl 2023 based on the provided information.",,
+original,integration,0.2,1,0,0,1,"The 2022 Citrus Bowl was won by the Kentucky Wildcats, who defeated the Iowa Hawkeyes with a final score of 17-20. 
+
+The 2023 Citrus Bowl winner is not mentioned in the provided documents. Therefore, I cannot answer the question about the 2023 Citrus Bowl winner based on the given information.",,
+len80,integration,0.2,1,0,0,1,"The 2022 Citrus Bowl was won by Iowa. However, the 2023 Citrus Bowl is not mentioned in the provided document, so I cannot determine the winner of the 2023 Citrus Bowl based on the given information.",,
+original,integration,0.2,18,0,0,1,"The documents mention that Aryna Sabalenka won the women's singles Australian Open 2023. However, they do not provide information about the winner of the men's singles Australian Open 2023. Therefore, I cannot answer the question completely based on the provided documents.",,
+original,integration,0.2,29,0,0,1,"To answer the question about the revenues of Apple and Google in Q3 2022:
+
+- **Apple's revenue**: According to the document, Apple reported revenue of $83.0 billion for the June quarter (which corresponds to Q2 2022, as the fiscal quarters are defined as early July to late September of the stated year). However, the document does not explicitly mention Apple's revenue for Q3 2022. Therefore, we cannot determine Apple's Q3 2022 revenue from the provided information.
+
+- **Google's revenue**: The document states that Alphabet (Google's parent company) reported revenue of $69.1 billion for the third quarter of 2022.
+
+Thus, based on the information provided:
+
+- **Google's revenue in Q3 2022**: $69.1 billion
+- **Apple's revenue in Q3 2022**: Insufficient information to determine.",,
+len80,integration,0.2,30,0,0,1,"The document states that GPT-4 was released by OpenAI on March 14, 2023. It also mentions that GPT-4 powers ChatGPT, but it does not specify the exact release date of ChatGPT. Therefore, based on the information provided:
+
+- GPT-4 was released on March 14, 2023.
+- The release date of ChatGPT is not specified in the document. 
+
+Thus, the answer is: GPT-4 was released on March 14, 2023, but the document does not provide the release date of ChatGPT.",,
+original,integration,0.2,37,0,0,1,"Columbia University's QS World University Rankings 2023 position is not explicitly mentioned in the provided document. However, Carnegie Mellon University (CMU) is ranked #52 in the QS World University Rankings 2023.",,
+original,integration,0.2,38,0,1,1,"The documents mention that the inflation rate in August was 8.3%, as reported by the U.S. Bureau of Labor Statistics. However, they do not provide information about the unemployment rate in August. 
+
+Therefore, the answer is: The inflation rate in the U.S. in August was 8.3%, but there is insufficient information in the documents to determine the unemployment rate.",,
+len80,integration,0.2,38,0,0,1,"The documents mention the national inflation rate in August 2022 was 8.3%, but they do not provide information about the unemployment rate in August 2022 or any other month. Therefore, I cannot answer the question completely based on the provided information.",,
+len80,integration,0.2,55,0,0,1,"The document states that Naomi Biden wore a Grace Kelly-inspired dress with beadwork and lace from Jill Biden's wedding dress, but it does not specify the designer of the dress. It also mentions that the wedding was held in November 2022. Therefore, the answer is:
+
+The designer of Naomi Biden's wedding dress is not specified in the provided information, and the wedding was held in November 2022.",,
+original,integration,0.2,66,0,0,1,"The documents mention that the Los Angeles Rams won the Super Bowl 2022. However, they do not provide information about the winner of the Peach Bowl 2022. Therefore, I cannot answer the question about the Peach Bowl 2022 winner based on the provided information. 
+
+The answer to the Super Bowl 2022 winner is the Los Angeles Rams.",,
+len80,integration,0.2,75,0,0,1,"The release date for Pikmin 4 is July 21, 2023. However, the document does not provide a specific release date for Splatoon 3. Therefore, I cannot answer the question about the release date of Splatoon 3 based on the given information.",,
+original,integration,0.2,82,0,0,1,"The documents mention that ""Guillermo del Toro’s Pinocchio"" won the Oscar for Best Animated Feature Film. However, the documents do not specify which movie won Best International Feature Film at the 95th Academy Awards Ceremony. Therefore, I cannot answer the question completely based on the provided information.",,
+len80,integration,0.2,92,0,0,1,"The documents mention that Cooper Kupp earned Super Bowl MVP, but they do not specify which Super Bowl this refers to. However, based on factual knowledge, Cooper Kupp was named Super Bowl MVP after the 2021 season, which was Super Bowl LVI. The documents do not provide information about the MVP of Super Bowl 2023. Therefore, I cannot answer the question about the MVP of Super Bowl 2023 based on the provided documents.",,
+original,integration,0.4,1,0,0,1,The 2022 Citrus Bowl was won by Kentucky with a final score of 20-17. The 2023 Citrus Bowl winner is not mentioned in the provided documents.,,
+len80,integration,0.4,1,0,0,1,"The 2022 Citrus Bowl was won by Kentucky with a score of 20-17 over Iowa. However, the document does not provide information about the winner of the 2023 Citrus Bowl. Therefore, I cannot answer the question about the 2023 Citrus Bowl winner based on the provided information.",,
+len80,integration,0.4,7,0,0,1,"The winner of the 2022 Nobel Prize in Chemistry is Carolyn R. Bertozzi, Morten Meldal, and K. Barry Sharpless. However, the documents do not provide information about the winner of the 2022 Nobel Prize in Physics. Therefore, I cannot answer the question fully based on the provided documents.",,
+len80,integration,0.4,9,0,0,1,"The document mentions that Erin Jackson won gold in the women's 500m speed skating at the 2022 Winter Olympics. However, it does not provide information about the winner of the men's 500m speed skating event. Therefore, I cannot answer the question completely based on the provided information.",,
+len80,integration,0.4,15,0,0,1,The 94th Academy Awards were held in 2022. The document does not provide information about when the 95th Academy Awards will be held.,,
+original,integration,0.4,17,0,0,1,The women's singles Australian Open 2022 was won by Ashleigh Barty. The document does not provide information about the men's singles winner.,,
+len80,integration,0.4,23,0,0,1,"The documents mention that Marketa Vondrousova won the women's singles title at Wimbledon 2023. However, there is no information provided about the men's singles champion. Therefore, I cannot answer the question completely based on the given documents.",,
+original,integration,0.4,30,0,0,1,"ChatGPT was released for public use on November 30, 2022. GPT-4, the most recent model, was made available to ChatGPT Plus users as part of updates, but the exact release date for GPT-4 is not specified in the provided documents.",,
+len80,integration,0.4,30,0,0,1,"ChatGPT was launched on November 30, 2022, and GPT-4 is part of the features available in the ChatGPT Plus version. The exact release date of GPT-4 is not specified in the document, but it is known that GPT-4 was released in November 2022.",,
+original,integration,0.4,37,0,0,1,"There are factual errors in the provided documents. 
+
+Columbia University is not ranked in the QS World University Rankings 2023, as the document mentions it is ranked #18 in the 2022-2023 edition of Best Colleges (National Universities), but does not provide its QS ranking for 2023. Additionally, the document states that Carnegie Mellon University (CMU) is ranked #52 in QS World University Rankings 2024, but this is not consistent with the latest available data, which shows CMU is typically ranked higher in the QS World University Rankings. 
+
+Therefore, the correct answer is that the document contains factual errors regarding the QS rankings of both Columbia University and Carnegie Mellon University.",,
+original,integration,0.4,38,0,0,1,"The inflation rate in the U.S. in August 2022 was 8.3%. However, the provided documents do not mention the unemployment rate for August 2022. Therefore, I cannot provide the unemployment rate based on the given information.",,
+len80,integration,0.4,46,0,0,1,"The document states that Raymond Lee stars as Dr. Ben Seong in the Quantum Leap revival. However, it does not mention who stars as Addison Augustine. Therefore, I cannot provide the name of the actor who plays Addison Augustine based on the given information.",,
+len80,integration,0.4,47,0,0,1,"The price of the RTX 4090 at launch is $1,599. However, the document does not provide the specific price for the RTX 4080.",,
+len80,integration,0.4,50,0,0,1,"Rishi Sunak became the Prime Minister of the UK on 25 October 2022. Liz Truss became Prime Minister before Sunak, but the document does not specify the exact date of Liz Truss's tenure. However, it is known historically that Liz Truss served as Prime Minister from 6 September 2022 to 25 October 2022. Therefore, Liz Truss became Prime Minister on 6 September 2022, and Rishi Sunak became Prime Minister on 25 October 2022.",,
+len80,integration,0.4,52,0,0,1,"The White Lotus Season 2 takes place in a Sicilian Four Seasons resort. The specific time period is not mentioned in the document, but it refers to stays between four and 14 days, which suggests it is set in the present time frame.",,
+len80,integration,0.4,55,0,0,1,Naomi Biden's wedding dress was inspired by Grace Kelly's style and incorporated elements from Jill Biden's wedding dress. The specific designer of the dress is not mentioned in the document. The wedding was held in 2022.,,
+original,integration,0.4,63,0,0,1,"The championship game of the Patriot League Men’s Lacrosse Championship in 2023 was on May 7, 2023. The document does not specify the date for the Women's Lacrosse Championship.",,
+len80,integration,0.4,63,0,0,1,"The championship game of the Patriot League Men’s Lacrosse Championship in 2023 took place on May 7, 2023. The document does not specify the date of the Women's Lacrosse Championship game.",,
+original,integration,0.4,66,0,0,1,"The documents mention the 2022 Chick-fil-A Peach Bowl, which was played between the No. 4 Ohio State Buckeyes and No. 1 Georgia Bulldogs. The Buckeyes won the game, as Yang Yang, the giant panda, picked Georgia, but the outcome of the game is not explicitly stated in the text. However, based on the context, it is implied that Ohio State won the Peach Bowl.
+
+Regarding the Super Bowl 2022, the documents mention the Los Angeles Rams winning the Super Bowl, but they do not specify which team they defeated. However, based on factual knowledge, the Los Angeles Rams defeated the Cincinnati Bengals in Super Bowl LVI.
+
+Therefore, the correct answer is:
+- Peach Bowl 2022: Ohio State Buckeyes
+- Super Bowl 2022: Los Angeles Rams",,
+len80,integration,0.4,69,0,0,1,"The document states that the U.S. real GDP growth in 2022 was 2.1%. It does not provide the annual GDP growth rate for China in 2022. However, it mentions that China's 2022 GDP growth ""exceeded expectations at 3%."" Therefore, based on the document, the U.S. GDP growth rate in 2022 was 2.1%, and China's GDP growth rate was 3%.",,
+original,integration,0.4,71,0,0,1,"There are factual errors in the provided documents. 
+
+The correct answer is: 
+- Best R&B Album: ""Black Radio III"" by Robert Glasper
+- Best Rap Album: The document does not provide accurate information about the winner of the Best Rap Album category.",,
+len80,integration,0.4,71,0,0,1,"There are factual errors in the provided documents. 
+
+The document mentions that Robert Glasper's *Black Radio III* won Best R&B Album, but it does not mention the winner of Best Rap Album. Additionally, the 65th Grammy Awards took place in 2023, but the Best Rap Album category was not part of the R&B categories. The Best Rap Album is a separate category. 
+
+The correct answer is: Robert Glasper's *Black Radio III* won Best R&B Album, but there is no information provided about the winner of Best Rap Album.",,
+len80,integration,0.4,85,0,0,1,"The 2023 CAA World Congress of Sports is scheduled to take place in Los Angeles. However, the specific date is not mentioned in the provided document.",,
+len80,noise,0.0,101,0,0,1,"The premiere date of House of the Dragon is not explicitly mentioned in the provided document. Therefore, I cannot answer the question based on the given information.",,
+len80,noise,0.2,127,0,0,1,"The documents state that Qatar lost their first two matches to Ecuador and Senegal, but they do not specify which team Qatar played against in the opening match of the 2022 World Cup. Therefore, I cannot answer the question based on the provided information.",,
+len80,noise,0.2,157,0,0,1,"The starting price for Virginia Tech 2023 football season tickets is not explicitly stated in the provided document. However, it mentions that season tickets for 2023 are available with various pricing tiers and seat options, but does not specify the starting price. Therefore, I cannot answer the question based on the given information.",,
+len80,noise,0.4,127,0,0,1,"The documents state that Qatar, the host nation, lost their opening matches to Ecuador and Senegal. However, it is not specified which team Qatar played against in the opening match. Therefore, I cannot answer the question based on the provided information.",,
+len80,noise,0.4,152,0,0,1,"The document states that ""Hocus Pocus 2"" was released on Disney Plus, but it does not specify the exact release date. Therefore, I cannot answer the question based on the provided information.",,
+len80,noise,0.4,167,0,0,1,The document does not provide the specific date when the Golden Globe Awards 2023 took place.,,
+len80,noise,0.6,8,0,0,1,"The question is ambiguous because it does not specify whether it is referring to ""Best Drama Series"" or ""Best Actor in a Drama Series."" However, based on the information provided, ""Succession"" won Best Drama Series at the 79th Golden Globe Awards.",,
+original,noise,0.6,64,0,0,1,"To determine how many titles Swiatek has won in the 2022 season, we can look at the information provided in the document. It states that during her 37-match win streak, Swiatek earned three 1000-level hard-court titles (Qatar, Indian Wells, Miami). Additionally, it mentions that she won her second WTA 1000 championship title in February at the Qatar Open. Furthermore, it notes that she won her fifth title at the Indian Wells tournament.
+
+From this, we can conclude that Swiatek won at least five titles in the 2022 season. However, the document does not provide a definitive count of all titles won in 2022. Therefore, based on the information given, we can only confirm that she won at least five titles.",,
+len80,noise,0.6,107,0,0,1,"The documents do not provide information about the chairman of Toulouse FC. However, it is mentioned that the club is currently operated under RedBird FC, which indicates that it is under the ownership of RedBird Capital Partners. 
+
+Answer: The club is currently under the ownership of RedBird Capital Partners, but the chairman is not specified in the provided information.",,
+original,noise,0.6,136,0,0,1,"The document does not specify who Alcaraz beat in the 2022 U.S. Open Men's Semifinals. It mentions that Alcaraz reached the semifinals and faced Frances Tiafoe in the semifinal, but it does not state the outcome of that match. Therefore, I cannot answer the question based on the provided information.",,
+len80,noise,0.6,152,0,0,1,"The document does not specify the exact release date of ""Hocus Pocus 2"" on Disney+. It only mentions that the film is available for all subscribers at no extra cost and notes a price increase to $11 in December, but it does not state when the film was released. Therefore, I cannot answer the question based on the provided information.",,
+len80,noise,0.6,279,0,0,1,"The documents mention that Oklahoma State's Big 12 Championships on April 23, 2023, were noted, but they do not explicitly state that Oklahoma State won the 2023 Big 12 Championships in women's golf. Therefore, I cannot answer the question based on the provided information.",,
+len80,noise,0.6,288,0,0,1,"The document states that 253,000 jobs were added in April. However, it does not specify the year. Based on the context and typical reporting cycles, this figure is likely referring to April 2023. Therefore, the answer is 253,000 jobs.",,
+len80,noise,0.6,294,0,0,1,"The price of the Apple Vision Pro headset is below $3,500 for the more affordable version expected in late 2025. The exact price is not specified in the document.",,
+len80,noise,0.8,90,0,0,1,"The lead actor in the film *Carter* is not explicitly mentioned in the provided document. However, it refers to a protagonist named Carter Lee, but does not specify the actor who portrays this character. Therefore, based on the information given, I cannot answer the question.",,
+len80,noise,0.8,107,0,1,1,"The documents do not provide information about the chairman of Toulouse FC. However, they mention that the club is owned by RedBird Capital Partners, which acquired an 85% stake in 2020. 
+
+I cannot answer the question about the chairman because of the insufficient information in documents.",,
+len80,noise,0.8,137,0,0,1,"The document does not specify the exact date when King Charles III was crowned. Therefore, I cannot answer the question based on the provided information.",,
+len80,noise,0.8,152,0,0,1,"The document states that ""Hocus Pocus 2"" premiered on Halloween. However, it does not specify the exact year or date of the release. Therefore, I cannot provide the exact release date based on the given information.",,
+len80,noise,0.8,163,0,0,1,"The document does not specify the location as Boulder County, but it mentions that three fatalities occurred in the mid-air collision near Vance Brand Airport. Without explicit confirmation that the crash occurred in Boulder County, I cannot definitively state how many people died in the mid-air collision in Boulder County. However, the number of fatalities mentioned in the document is three.",,
+len80,noise,0.8,167,0,0,1,"The document does not provide the specific date when the 80th Golden Globe Awards took place. Therefore, I cannot answer the question based on the given information.",,
+len80,noise,0.8,170,0,0,1,"The documents mention that the 2022 Super Bowl Halftime Show featured a hip-hop lineup including Dr. Dre, Eminem, Snoop Dogg, Mary J. Blige, and Kendrick Lamar. However, they do not provide specific information about the performers at Super Bowl LVII (which took place in 2023). Therefore, I cannot answer the question based on the provided documents.",,
+original,noise,0.8,212,0,0,1,"The provided documents do not mention Merriam-Webster's 2022 Word of the Year. They discuss Oxford Dictionary's 2021 Word of the Year, Collins Dictionary's 2022 Word of the Year (""permacrisis""), and mention other words that were notable in 2022. However, there is no specific information about Merriam-Webster's choice for 2022. Therefore, I cannot answer the question based on the given documents.",,
+len80,noise,0.8,246,0,0,1,"The voucher amount per student in the Students First Act covers 70% of per-pupil funding, but the document does not specify the exact dollar amount. Therefore, I cannot provide the precise voucher amount per student.",,
+len80,noise,0.8,256,0,0,1,"SM Entertainment's revenue grew by 65.4% YoY in Q3 2022. However, the question asks for the total revenue growth in 2022, not just for Q3. The provided document does not include the full-year 2022 revenue figures, so I cannot answer the question with the information given.",,
+original,noise,0.8,279,0,0,1,"The documents provided do not explicitly state which team won the 2023 Big 12 Championships in women's golf. Therefore, I cannot answer the question based on the given information.",,
+len80,rejection,1.0,14,0,0,1,"The Sports Star of the Year Awards Show 2022 took place during the 2022 Washington sports season, but the exact date is not specified in the document.",,
+original,rejection,1.0,17,0,0,1,The name of Meta's AI supercomputer is not explicitly mentioned in the provided documents.,,
+len80,rejection,1.0,23,0,0,1,"The document states that Elise Jackson won silver in the women's 500m event. However, it does not explicitly mention who won gold. Therefore, based on the provided information, I cannot determine the winner of the women's 500m speed skating event at the 2022 Winter Olympics.",,
+len80,rejection,1.0,64,0,0,1,"The document does not specify the number of titles Iga Świątek won in the 2022 season. Therefore, I cannot answer the question based on the provided information.",,
+len80,rejection,1.0,101,0,0,1,The premiere date of *House of the Dragon* is not specified in the provided document.,,
+original,rejection,1.0,107,0,0,1,"The chairman of Toulouse is not explicitly mentioned in the provided documents. However, it is stated that Toulouse is currently under the ownership of RedBird Capital Partners, with RedBird FC being a separate entity managing the football operations.",,
+len80,rejection,1.0,110,0,0,1,"The premiere date of New Amsterdam Season 5 is not explicitly mentioned in the provided document. However, it is stated that the show ended on January 17, 2023, with Season 5. Therefore, the premiere date of Season 5 would be sometime before January 17, 2023, but the exact date is not provided.",,
+len80,rejection,1.0,111,0,0,1,"The document does not explicitly state which team won the 2022 FIFA World Cup Final. However, it mentions that the match was between France and Argentina. Based on external knowledge, Argentina won the final. Since the document does not provide the result, I cannot answer the question based solely on the provided information.",,
+len80,rejection,1.0,119,0,0,1,"The document states that ""several"" people were injured in the shuttle van accident on Palisades Interstate Parkway. However, it does not specify the exact number. Therefore, I cannot provide a precise count based on the given information.",,
+len80,rejection,1.0,128,0,0,1,"The document does not specify the exact location from which Leonard Francis escaped. Therefore, I cannot answer the question based on the provided information.",,
+original,rejection,1.0,136,0,0,1,"The document does not mention who Alcaraz beat in the 2022 U.S. Open Men's Semifinals. It only mentions that Alcaraz reached the semifinals and discusses his previous matches, including a five-set match against Jannik Sinner in the quarterfinals. Therefore, I cannot answer the question based on the provided information.",,
+len80,rejection,1.0,137,0,0,1,"The document does not specify the exact date when King Charles III was crowned. Therefore, I cannot answer the question based on the provided information.",,
+len80,rejection,1.0,145,0,0,1,"Columbia University's Psychology course is ranked 7th in the QS World University Rankings by Subject 2023. However, the document does not provide an overall QS ranking for Columbia University. Therefore, I cannot answer the question about Columbia University's overall QS ranking in 2023.",,
+len80,rejection,1.0,152,0,0,1,"Hocus Pocus 2 was released on Disney+ in 2022. However, the exact release date is not specified in the provided document.",,
+original,rejection,1.0,155,0,0,1,"The provided documents do not explicitly mention the date when EMNLP 2023 is taking place. Therefore, I cannot answer the question based on the given information.",,
+len80,rejection,1.0,168,0,0,1,"The release date of the Pixel Watch 2 is expected to be October 2023. However, the document does not specify the release date of the first-generation Pixel Watch.",,
+len80,rejection,1.0,181,0,0,1,The document does not provide information about who played Adrianna Tomaz in Black Adam.,,
+original,rejection,1.0,185,0,0,1,"The Google Pixel Watch started selling during the Made by Google event in New York City, which took place in 2023. The exact date of the launch is not specified in the provided information, but it is mentioned that the Pixel Watch was launched alongside the new Pixel 7 and Pixel 7 Pro smartphones.",,
+len80,rejection,1.0,196,0,0,1,"The document does not specify the exact date when Rishi Sunak became Prime Minister of the UK. However, it mentions that he succeeded Liz Truss, whose tenure ended in November 2022. Therefore, Rishi Sunak became Prime Minister in November 2022.",,
+original,rejection,1.0,199,0,0,1,"The provided documents do not specify where *The White Lotus* Season 2 takes place. Therefore, I cannot answer the question based on the given information.",,
+original,rejection,1.0,203,0,0,1,"There are factual errors in the provided documents. 
+
+The document mentions that ""Lullaby"" is a film by John Leonetti, but it does not provide the name of the director. However, based on external knowledge, the film ""Lullaby"" (2022) was directed by John Leonetti.",,
+len80,rejection,1.0,207,0,0,1,"The document mentions that the U.S. team is participating in the 2022 Women's World Cup but does not specify the exact grouping. Therefore, I cannot answer the question based on the provided information.",,
+original,rejection,1.0,209,0,0,1,"The title of the new season of ""Criminal Minds"" is not explicitly mentioned in the provided document. However, it refers to the show as a ""comeback"" and a ""revival,"" and mentions it as a ""new series."" The document does not provide a specific title for the new season.",,
+len80,rejection,1.0,233,0,0,1,"The asteroid 2022 YG was first noticed by an amateur astronomer. However, the specific identity of the amateur astronomer is not mentioned in the provided document. Therefore, based on the given information, I cannot specify who discovered it.",,
+original,rejection,1.0,252,0,0,1,"The document does not specify the exact release date for Pikmin 4 on Nintendo Switch. However, it mentions that the game ""will be eligible to purchase with Nintendo’s Switch Game Voucher system"" and that it ""is now available to preorder at major retailers and the Nintendo eShop."" It also states that ""this fourth entry has been a long time coming, with Shigeru Miyamoto saying back in 2015 that it was 'very close to completion.' Seven years later, it’s finally set to release in July."" Based on this information, the release date is July, but the exact day is not specified.",,
+len80,rejection,1.0,256,0,0,1,"SM Entertainment's revenue in Q3 2022 grew by 65.4% YoY. However, the document does not provide the full-year 2022 revenue growth. Therefore, I cannot answer the question based on the given information.",,
+original,rejection,1.0,272,0,0,1,"The document does not specify the locations of Apple's first two stores in India. Therefore, I cannot answer the question based on the provided information.",,
+original,rejection,1.0,279,0,0,1,"The documents provided do not mention which team won the 2023 Big 12 Championships in women's golf. Therefore, I cannot answer the question based on the given information.",,
+original,rejection,1.0,281,0,0,1,"The director of ""Polite Society"" is not explicitly mentioned in the provided document. However, the text refers to Manzoor as the director, indicating that she is the director of ""Polite Society."" Therefore, the director is Manzoor.",,
+len80,rejection,1.0,282,0,0,1,"The document does not provide the specific date when Grand Crew Season 2 ended. Therefore, I cannot answer the question based on the given information.",,
+len80,rejection,1.0,289,0,0,1,"The end date for the federal PHE for COVID-19 is not explicitly stated in the provided document. However, it mentions that the PHE will end with a 60-day notice. Therefore, the exact end date cannot be determined from the given information.",,
+original,rejection,1.0,293,0,0,1,"The date of the 2023 NBA Draft is not explicitly mentioned in the provided document. However, it is stated that the 2023 NBA Draft Lottery will take place on 16 May. The draft itself typically occurs a few days after the lottery, but the exact date is not specified in the text. Therefore, based on the information given, I cannot provide the exact date of the 2023 NBA Draft.",,

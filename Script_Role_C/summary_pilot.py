@@ -1,4 +1,9 @@
-"""Compare the two len80 tune runs using stored answer labels, without a baseline."""
+"""Compare the two models on summary-only tuning runs.
+
+Role C: Jingqi Cao
+Output: Tune-only rates, paired model differences and refusal review CSVs.
+Pipeline: Exploratory analysis before the held-out evaluation.
+"""
 from argparse import ArgumentParser
 from collections import defaultdict
 from pathlib import Path
@@ -64,5 +69,5 @@ def report(root, files, out):
 if __name__=="__main__":
     p=ArgumentParser(description=__doc__)
     p.add_argument("files",type=Path,nargs=2); p.add_argument("--root",type=Path,default=Path("."))
-    p.add_argument("--out",type=Path,default=Path("role_c/outputs/summary_tune"))
+    p.add_argument("--out",type=Path,default=Path("Script_Role_C/outputs/summary_tune"))
     args=p.parse_args(); report(args.root,args.files,args.out)

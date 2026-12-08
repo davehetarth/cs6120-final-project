@@ -1,3 +1,9 @@
+"""Check answer matching, refusal rules and scoring on synthetic inputs.
+
+Role C: Jingqi Cao
+Output: Unit-test pass/fail report.
+Pipeline: Validates scoring rules before interpreting results.
+"""
 import csv
 import json
 import tempfile
