@@ -1,0 +1,9 @@
+model,condition,rows,settings,file
+qwen3-4b,len150,660,10,qwen3-4b_len150_tune.jsonl
+qwen3-4b,len30,660,10,qwen3-4b_len30_tune.jsonl
+qwen3-4b,len80,660,10,qwen3-4b_len80_tune.jsonl
+qwen3-4b,original,660,10,qwen3-4b_original_tune.jsonl
+qwen3-4b,per_doc-len80,660,10,qwen3-4b_per_doc-len80_tune.jsonl
+qwen3-4b,source_hedge_note_v1-f6,360,6,qwen3-4b_source_hedge_note_v1-f6_tune.jsonl
+qwen3-8b,len80,660,10,qwen3-8b_len80_tune.jsonl
+qwen3-8b,original,660,10,qwen3-8b_original_tune.jsonl

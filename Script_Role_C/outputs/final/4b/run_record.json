@@ -1,0 +1,66 @@
+{
+  "model": "qwen3-4b",
+  "pairs": 1540,
+  "dataset_question_ids": 350,
+  "metadata": {
+    "original_dtype": [
+      "float16"
+    ],
+    "original_load_4bit": [
+      false
+    ],
+    "original_prompt_version": [
+      null
+    ],
+    "original_summarizer": [
+      null
+    ],
+    "len80_dtype": [
+      "float16"
+    ],
+    "len80_load_4bit": [
+      false
+    ],
+    "len80_prompt_version": [
+      "8d0fcff2"
+    ],
+    "len80_summarizer": [
+      "qwen3-4b"
+    ]
+  },
+  "label_checks": {
+    "original": {
+      "detection_disagreements": 5,
+      "rows": 1540,
+      "source_loose_disagreements": 26,
+      "source_strict_disagreements": 4
+    },
+    "len80": {
+      "detection_disagreements": 3,
+      "rows": 1540,
+      "source_loose_disagreements": 40,
+      "source_strict_disagreements": 10
+    }
+  },
+  "original_hashes_present": 1540,
+  "summary_hashes_present": 1540,
+  "gold_checked": false,
+  "inputs": [
+    {
+      "file": "qwen3-4b_original_test.jsonl",
+      "sha256": "f386d96b85e9b331390b5d93664405560d59ec0ab8ca579228e4fcff9b0a5804"
+    },
+    {
+      "file": "qwen3-4b_len80_test.jsonl",
+      "sha256": "b8cbf0f91838b91ee4d5f93ba1c6c8bbd2451e2b8d67cd52ad15dc4e712f2871"
+    },
+    {
+      "file": "split_30_70.json",
+      "sha256": "0773424f7614998ec86a9f244ba447308043b3a9b0559c3c69229e533964f572"
+    },
+    {
+      "file": "knew_it.csv",
+      "sha256": "0d7eb59ba360f996bba71538ed6e3391b5aef1ad9f6f2ff8a85cbac9bccae9e7"
+    }
+  ]
+}

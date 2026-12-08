@@ -1,4 +1,9 @@
-"""Role C: CPU-only scoring of English RGB outputs. See README.md."""
+"""Score RGB answers and refusals; provide shared scoring functions.
+
+Role C: Jingqi Cao
+Output: Inventory and split-level CSV reports when run as a command.
+Pipeline: Used after inference and imported by the paired evaluator.
+"""
 import argparse
 import csv
 import json
@@ -182,10 +187,10 @@ if __name__=="__main__":
     s.add_argument("--partial",action="store_true")
     args=p.parse_args(); root=args.root.resolve()
     if args.cmd=="inventory":
-        target=root/"role_c/outputs/tune_inventory.csv"
+        target=root/"Script_Role_C/outputs/tune_inventory.csv"
         inventory(root,target)
     else:
         require(not (args.partial and args.split=="test"),"Partial final reporting is disabled")
-        target=root/"role_c/outputs"/(args.split+("_pilot" if args.partial else ""))
+        target=root/"Script_Role_C/outputs"/(args.split+("_pilot" if args.partial else ""))
         score(root,args.manifest,args.split,target,args.partial)
     print("Wrote:",target)
