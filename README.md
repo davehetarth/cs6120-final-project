@@ -76,7 +76,7 @@ Each result file is made by one config. On Explorer, from the repository root:
     sbatch explorer/run.sbatch configs/final_qwen3-8b_original_test.yaml
     sbatch explorer/run.sbatch configs/final_qwen3-8b_len80_test.yaml
 
-Each log in `logs` should end with `ALL CHECKS PASSED`. `EXPLORER.md` lists which config makes every result file, including the tune runs used to choose the note length and format. Decoding is greedy, so a rerun with the same software and GPU type should give the same or nearly the same answers.
+Each log in `logs` should end with `ALL CHECKS PASSED`. Decoding is greedy, so a rerun with the same software and GPU type should give the same or nearly the same answers.
 
 ### Closed book check
 

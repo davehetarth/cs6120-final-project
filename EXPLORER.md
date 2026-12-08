@@ -4,7 +4,7 @@ This doc was mainly for the team and to save time I used AI to make these steps
 
 Steps to run on Northeastern's Explorer cluster. Every result file in `results` was made this way.
 
-First steps only for team for when thwy locally experiment
+First steps only for team for when they locally experiment
 
 ## 1. Get the code onto Explorer
 
@@ -15,7 +15,7 @@ Log in to Open OnDemand at https://ood.explorer.northeastern.edu, go to home and
 Do not install on the login node, it gets stopped. Get a GPU node first, then run the setup script from the project folder:
 
     srun --partition=gpu-interactive --nodes=1 --gres=gpu:1 --cpus-per-task=4 --mem=32G --time=02:00:00 --pty /bin/bash
-    cd cs6120-final-project
+    cd cs6120-final-project-main
     bash explorer/setup_env.sh
 
 ## 3. Check it works
