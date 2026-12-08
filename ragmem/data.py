@@ -1,3 +1,11 @@
+# Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
+# What it does: loads RGB's English data and picks each question's 5 documents with RGB's own
+#   sampling code, ported from RGB's evalue.py with seed 2333 for every question. The split
+#   functions at the bottom are not used; the split comes from splits/split_30_70.json, made
+#   by make_split.py.
+# Output: none, this is a helper.
+# Pipeline: first step of every run, used by run_summary.py and add_docs.py.
+
 """RGB data loading, document sampling (ported verbatim from RGB's evalue.py), and the frozen 30/70 split."""
 import json
 import math

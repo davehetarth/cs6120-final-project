@@ -1,4 +1,11 @@
 #!/bin/bash
+# Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
+# What it does: one time setup on an Explorer GPU node. Creates the conda environment, installs
+#   PyTorch 2.5.1 built for CUDA 12.1 and everything in requirements.txt, downloads RGB into
+#   third_party/RGB and checks that the GPU works.
+# Output: the conda environment in the envs folder in your home directory, and the RGB data
+#   in third_party/RGB.
+# Pipeline: run once before anything else.
 # one-time setup, run it on a GPU node (after srun), from the project folder
 ENV=$HOME/envs/rag-roleA
 if [ -z "$SLURM_JOB_ID" ]; then

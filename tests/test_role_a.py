@@ -1,3 +1,11 @@
+# Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
+# What it does: 19 tests of the Role A pipeline on a small fake RGB dataset with a mock model,
+#   so no GPU is needed. Checks that the note writer never sees the question, that notes use
+#   the same documents as the baseline, that stopped runs continue correctly, that edited
+#   prompts are never mixed with old results, and that check_run works.
+# Output: PASS or FAIL for each test, then 19/19 passed.
+# Pipeline: run before any GPU run and after any code change.
+
 """Tests for Role A. Runs without a GPU or the real RGB data:
 
     python tests/test_role_a.py

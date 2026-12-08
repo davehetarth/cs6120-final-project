@@ -1,3 +1,10 @@
+# Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
+# What it does: adds the 5 documents to result files that were made before each row stored
+#   them. Rebuilds the documents with RGB's fixed seed and checks them against the fingerprints
+#   saved during the run.
+# Output: updates the given results files and keeps a .bak backup of each.
+# Pipeline: one time fix after inference, used on the first three tune files.
+
 """Adds the documents to result files from before we saved them in each row.
 
     python -m ragmem.add_docs results/qwen3-4b_len80_tune.jsonl results/qwen3-8b_len80_tune.jsonl

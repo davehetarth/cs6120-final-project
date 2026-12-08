@@ -1,3 +1,10 @@
+# Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
+# What it does: loads Qwen3 or Llama with Hugging Face Transformers in float16, optionally in
+#   4 bit, with Qwen3 thinking mode off and greedy decoding, and generates text in batches.
+#   Also has a mock model used by the tests.
+# Output: none, this is a helper.
+# Pipeline: used by run_summary.py for writing notes and for answering.
+
 """Model backends. All expose generate_batch(list_of_message_lists, max_new_tokens=None) -> list[str]."""
 import re
 

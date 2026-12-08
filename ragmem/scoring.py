@@ -1,3 +1,10 @@
+# Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
+# What it does: RGB's answer matching rule and its refusal and factual errors markers, plus our
+#   extra metrics such as false refusals and loose refusals, and bootstrap intervals.
+# Output: none, this is a helper.
+# Pipeline: labels every answer in run_summary.py and prints the table at the end of each run.
+#   The numbers in the paper come from Script_Role_C/paired_test.py.
+
 """Scoring. `checkanswer` and the strict refusal/fact markers are RGB's own; the rest is new for this project."""
 import re
 import numpy as np

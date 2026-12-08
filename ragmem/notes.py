@@ -1,3 +1,10 @@
+# Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
+# What it does: writes the notes. Loads a note prompt from the prompts folder, fills in the
+#   documents but never the question, removes Qwen3 thinking text, and saves every note so a
+#   stopped run can continue where it left off.
+# Output: note files in results/notes, written through run_summary.py.
+# Pipeline: inference step, called by run_summary.py.
+
 """Writing the summary notes (Role A).
 
 The summarizer only gets the documents, not the question - in the memory setting the

@@ -1,4 +1,8 @@
 #!/bin/bash
+# Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
+# What it does: turns on the conda environment and sets the cache folders on Explorer.
+# Output: none, it only sets up the shell.
+# Pipeline: run with source explorer/env.sh before every run; also used by run.sbatch.
 # run "source explorer/env.sh" before anything else
 # model downloads go to /scratch, everything else stays in home
 module load anaconda3/2024.06

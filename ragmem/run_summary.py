@@ -1,3 +1,13 @@
+# Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
+# What it does: main Role A runner. For each question it builds the same 5 RGB documents as the
+#   baseline, has the model write an 80 word note without seeing the question, then answers with
+#   RGB's prompt from the note only and scores the answer with RGB's rule. With condition original
+#   it skips the note and answers from the documents, which is our baseline.
+# Output: one jsonl file per model, condition and split in results, one row per question and
+#   noise rate, plus the saved notes in results/notes.
+# Pipeline: inference step. Runs after the split is made by make_split.py and before scoring
+#   in Script_Role_C/paired_test.py. Launched with explorer/run.sbatch and a config from configs.
+
 """Role A runner.
 
 Usage:

@@ -1,4 +1,9 @@
 #!/bin/bash
+# Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
+# What it does: Slurm batch job. Runs run_summary.py for one config, then check_run.py.
+# Output: the result files described in run_summary.py, and a log in the logs folder named
+#   after the job number that ends with ALL CHECKS PASSED.
+# Pipeline: how every tune and test run in the paper was launched.
 #SBATCH --job-name=roleA
 #SBATCH --partition=gpu
 #SBATCH --nodes=1

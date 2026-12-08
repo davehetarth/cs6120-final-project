@@ -1,3 +1,9 @@
+# Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
+# What it does: builds the answer prompt from RGB's system prompt and instruction, and decides
+#   what the answering model reads: the original documents, the note, or nothing.
+# Output: none, this is a helper.
+# Pipeline: used by run_summary.py when answering.
+
 """What the answering model gets to read. This is the knob the project varies.
 
 - original : RGB's sampled documents, unchanged (the RGB baseline)

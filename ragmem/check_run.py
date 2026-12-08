@@ -1,3 +1,11 @@
+# Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
+# What it does: checks a finished run. Every item is present, there are no duplicates, the
+#   documents match the baseline, every answer used its own note and the labels match RGB's
+#   rule. Prints a few examples to read.
+# Output: a PASS, WARN or FAIL report on screen, which is the end of each batch log. Exits with
+#   an error if any check fails.
+# Pipeline: right after each run_summary.py run, before the results go to scoring.
+
 """Checks a finished run. Use the same config the run used:
 
     python -m ragmem.check_run --config configs/2_qwen3-4b_len80_tune.yaml --samples 3
