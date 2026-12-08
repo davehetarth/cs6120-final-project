@@ -1,3 +1,10 @@
+# Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
+# What it does: hedge analysis. Checks whether the documents hedge the answer, and whether the
+#   note keeps that hedge, using the documents stored in each result row.
+# Output: results/hedge_stats_tune.json from the stats command, and for each scored run a file
+#   in results ending in _hedges.jsonl, plus a summary table on screen.
+# Pipeline: last step, after the note runs. Its findings are in results/ROLE_D_findings.md.
+
 """Do summary notes keep the hedges the documents put on the answer? (Role D)
 
 Usage:

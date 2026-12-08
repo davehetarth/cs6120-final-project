@@ -1,6 +1,7 @@
 """Check answer matching, refusal rules and scoring on synthetic inputs.
 
 Role C: Jingqi Cao
+Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
 Output: Unit-test pass/fail report.
 Pipeline: Validates scoring rules before interpreting results.
 """

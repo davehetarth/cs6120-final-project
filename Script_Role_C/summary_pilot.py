@@ -1,6 +1,7 @@
 """Compare the two models on summary-only tuning runs.
 
 Role C: Jingqi Cao
+Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
 Output: Tune-only rates, paired model differences and refusal review CSVs.
 Pipeline: Exploratory analysis before the held-out evaluation.
 """

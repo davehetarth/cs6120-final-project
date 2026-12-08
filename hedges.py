@@ -1,3 +1,9 @@
+# Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
+# What it does: the hedge word list, such as reportedly, expected to and plans to, and helpers
+#   that find hedges in a text and in the words around an answer.
+# Output: none, this is a helper.
+# Pipeline: used by hedge_survival.py in the hedge analysis.
+
 """Hedge word list and helpers (Role D)."""
 import re
 

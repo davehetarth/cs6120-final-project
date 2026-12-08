@@ -1,3 +1,9 @@
+# Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
+# What it does: makes the frozen 30 percent tune and 70 percent test split of RGB's English
+#   questions, per task, with seed 6120. Refuses to run again if the split file already exists.
+# Output: splits/split_30_70.json
+# Pipeline: first step, run once before everything else. Every later step reads this split.
+
 """Create the frozen 30/70 tune/test split of RGB English questions.
 
 Run ONCE, commit splits/split_30_70.json, and never regenerate it.

@@ -1,6 +1,7 @@
 """Combine paired changes for Qwen3-4B and Qwen3-8B.
 
 Role C: Jingqi Cao
+Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
 Output: FINAL_TABLE.csv, with one row per model, setting and metric.
 Pipeline: Run after paired_test.py has produced both paired_changes.csv files.
 """

@@ -1,3 +1,11 @@
+# Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
+# What it does: closed book check. Asks a model every RGB question with no documents and marks
+#   whether it answered correctly by RGB's match rule, then builds the knew it table for all models.
+# Output: one jsonl file per model and task in results, named model_closedbook_task.jsonl, and
+#   results/knew_it.csv with the columns task, qid, model and knew.
+# Pipeline: second step, after the split. knew_it.csv is used by the scoring in Script_Role_C
+#   and by ragmem/paper_numbers.py to split results into known and unknown questions.
+
 """Closed-book check: ask each model every RGB question with NO documents.
 
 Writes one JSONL row per question (shared team format) and builds the

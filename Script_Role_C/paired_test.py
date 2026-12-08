@@ -1,6 +1,7 @@
 """Compare original documents with 80-word notes on matched held-out questions.
 
 Role C: Jingqi Cao
+Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
 Output: Per-model rates, paired changes, per-question flags, review sheets and input hashes.
 Pipeline: Final evaluation after both prediction files are available.
 """

@@ -1,6 +1,7 @@
 """Score RGB answers and refusals; provide shared scoring functions.
 
 Role C: Jingqi Cao
+Group 4: Abhimanyu Bhasin, Jingqi Cao, Hetarth Siddharth Dave, Arvind Dharmesh Parekh
 Output: Inventory and split-level CSV reports when run as a command.
 Pipeline: Used after inference and imported by the paired evaluator.
 """
