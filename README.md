@@ -9,7 +9,7 @@ Memory agents often keep a short note instead of the documents they read, and an
 1. **Frozen split.** `make_split.py` split RGB's English questions 30% tune and 70% test, seed 6120, into `splits/split_30_70.json`. All choices were made on tune; test was run once at the end. The split is frozen, so do not rerun this script.
 2. **Closed book check.** `closed_book.py` asks four models every question with no documents. Output: `results/*_closedbook_*.jsonl` and `results/knew_it.csv`, which marks the questions each model already knew.
 3. **Original and note runs.** `ragmem/run_summary.py` builds RGB's five documents for each question, then either answers from them, which is the baseline, or first writes a note and answers from the note. Each run is set by a file in `configs` and launched on the Explorer cluster with `explorer/run.sbatch`. `ragmem/check_run.py` verifies every finished run. Output: `results/MODEL_CONDITION_SPLIT.jsonl`, for example `results/qwen3-4b_len80_test.jsonl`.
-4. **Scoring.** `evaluation/paired_test.py` compares the original and note runs on the same questions with paired bootstrap intervals, and `evaluation/build_final_table.py` combines both models. Output: `evaluation/outputs/final/`, including `FINAL_TABLE.csv` and `FINAL_RESULTS.md`.
+4. **Scoring.** `Script_Role_C/paired_test.py` compares the original and note runs on the same questions with paired bootstrap intervals, and `Script_Role_C/build_final_table.py` combines both models. Output: `Script_Role_C/outputs/final/`, including `FINAL_TABLE.csv` and `FINAL_RESULTS.md`.
 5. **Retention and other note analyses.** `ragmem/paper_numbers.py` reads the saved test runs and recomputes the paper numbers that come from the notes themselves: how often a note still contains the gold answer, accuracy split by that, how answers were lost, integration parts kept, closed book rates, known versus unknown questions, the planted fact counts in the one pager and the example notes. Output: `results/paper_numbers.txt`.
 6. **Hedge analysis.** `hedges.py` and `hedge_survival.py` check whether notes keep uncertainty words such as "reportedly" from the documents. Output: `results/hedge_stats_tune.json`, `results/*_hedges*.jsonl` and `results/ROLE_D_findings.md`.
 
@@ -26,7 +26,7 @@ Memory agents often keep a short note instead of the documents they read, and an
 | `configs/` | one file per run. The four `final_*_test.yaml` files are the test runs in the paper |
 | `explorer/` | cluster scripts: `setup_env.sh` installs everything once, `env.sh` is loaded before each run, `run.sbatch` is the batch job |
 | `EXPLORER.md` | step by step instructions for running on Explorer |
-| `evaluation/` | scoring and the final tables, step 4. See `evaluation/README.md` |
+| `Script_Role_C/` | scoring and the final tables, step 4. See `Script_Role_C/README.md` |
 | `hedges.py`, `hedge_survival.py` | hedge analysis, step 6 |
 | `results/` | all model outputs and the closed book table. See `results/README.md` |
 | `tests/test_role_a.py` | tests for the pipeline in `ragmem`, no GPU needed |
@@ -53,11 +53,11 @@ RGB is not stored in this repository. To get it on another machine, for example 
 
 All model outputs are in `results`, so the main comparison can be recomputed with plain Python 3.9 or later, from the repository root:
 
-    python evaluation/paired_test.py results/qwen3-4b_original_test.jsonl results/qwen3-4b_len80_test.jsonl --root . --out reproduced/4b
-    python evaluation/paired_test.py results/qwen3-8b_original_test.jsonl results/qwen3-8b_len80_test.jsonl --root . --out reproduced/8b
-    python evaluation/build_final_table.py reproduced
+    python Script_Role_C/paired_test.py results/qwen3-4b_original_test.jsonl results/qwen3-4b_len80_test.jsonl --root . --out reproduced/4b
+    python Script_Role_C/paired_test.py results/qwen3-8b_original_test.jsonl results/qwen3-8b_len80_test.jsonl --root . --out reproduced/8b
+    python Script_Role_C/build_final_table.py reproduced
 
-Compare `reproduced/FINAL_TABLE.csv` with `evaluation/outputs/final/FINAL_TABLE.csv`. Adding `--gold-dir third_party/RGB/data` to `paired_test.py` regrades every answer against RGB's gold answers.
+Compare `reproduced/FINAL_TABLE.csv` with `Script_Role_C/outputs/final/FINAL_TABLE.csv`. Adding `--gold-dir third_party/RGB/data` to `paired_test.py` regrades every answer against RGB's gold answers.
 
 ### Note analyses, no GPU needed
 
@@ -94,7 +94,7 @@ The same command with `--model qwen3-1.7b`, or with `--model llama3.1-8b --load-
 ## Tests
 
     python tests/test_role_a.py
-    python -m unittest discover -s evaluation -p "test_*.py" -v
+    python -m unittest discover -s Script_Role_C -p "test_*.py" -v
 
 The first checks the note pipeline with a small fake dataset and a mock model. The second checks the scoring rules. Neither needs a GPU or the RGB data.
 
